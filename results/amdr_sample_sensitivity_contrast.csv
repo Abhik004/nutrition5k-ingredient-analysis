@@ -1,0 +1,2 @@
+contrast,delta_mean,delta_sd,delta_median,interpretation
+no-SUBSTITUTE fixed cohort minus full analytic sample,-3.640625852573237,-0.19678253077772645,-4.23889553766827,sample-composition contrast; per-dish AMDR is identical because AMDR is computed from Nutrition5k macros

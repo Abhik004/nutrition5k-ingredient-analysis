@@ -1,0 +1,46 @@
+run,target,check,feature_set,value,n_ingredients
+main,AMDR,ridge OOF R2,Presence,0.447537,
+main,AMDR,ridge OOF R2,Macros,0.006114,
+main,AMDR,ridge OOF R2,Combined,0.444193,
+main,Food Compass,ridge OOF R2,Presence,0.640433,
+main,Food Compass,ridge OOF R2,Macros,0.563113,
+main,Food Compass,ridge OOF R2,Combined,0.812984,
+main,Food Compass,coef recovery (Spearman),Presence,0.638568,167.0
+main,Nutri-Score (−points),ridge OOF R2,Presence,0.56277,
+main,Nutri-Score (−points),ridge OOF R2,Macros,0.401763,
+main,Nutri-Score (−points),ridge OOF R2,Combined,0.584797,
+main,Nutri-Score (−points),coef recovery (Spearman),Presence,0.608608,181.0
+main,NRF9.3,ridge OOF R2,Presence,0.486517,
+main,NRF9.3,ridge OOF R2,Macros,0.149066,
+main,NRF9.3,ridge OOF R2,Combined,0.529032,
+main,NRF9.3,coef recovery (Spearman),Presence,0.468664,180.0
+noSUB_A_drop_dishes,AMDR,ridge OOF R2,Presence,0.525543,
+noSUB_A_drop_dishes,AMDR,ridge OOF R2,Macros,0.116015,
+noSUB_A_drop_dishes,AMDR,ridge OOF R2,Combined,0.562022,
+noSUB_A_drop_dishes,Food Compass,ridge OOF R2,Presence,0.698287,
+noSUB_A_drop_dishes,Food Compass,ridge OOF R2,Macros,0.710988,
+noSUB_A_drop_dishes,Food Compass,ridge OOF R2,Combined,0.899317,
+noSUB_A_drop_dishes,Food Compass,coef recovery (Spearman),Presence,0.772258,100.0
+noSUB_A_drop_dishes,Nutri-Score (−points),ridge OOF R2,Presence,0.647705,
+noSUB_A_drop_dishes,Nutri-Score (−points),ridge OOF R2,Macros,0.698067,
+noSUB_A_drop_dishes,Nutri-Score (−points),ridge OOF R2,Combined,0.877861,
+noSUB_A_drop_dishes,Nutri-Score (−points),coef recovery (Spearman),Presence,0.63047,109.0
+noSUB_A_drop_dishes,NRF9.3,ridge OOF R2,Presence,0.597128,
+noSUB_A_drop_dishes,NRF9.3,ridge OOF R2,Macros,0.264292,
+noSUB_A_drop_dishes,NRF9.3,ridge OOF R2,Combined,0.631865,
+noSUB_A_drop_dishes,NRF9.3,coef recovery (Spearman),Presence,0.579504,108.0
+excl_fish_dishes,AMDR,ridge OOF R2,Presence,0.459536,
+excl_fish_dishes,AMDR,ridge OOF R2,Macros,0.07958,
+excl_fish_dishes,AMDR,ridge OOF R2,Combined,0.455987,
+excl_fish_dishes,Food Compass,ridge OOF R2,Presence,0.649949,
+excl_fish_dishes,Food Compass,ridge OOF R2,Macros,0.2209,
+excl_fish_dishes,Food Compass,ridge OOF R2,Combined,0.448932,
+excl_fish_dishes,Food Compass,coef recovery (Spearman),Presence,0.68827,160.0
+excl_fish_dishes,Nutri-Score (−points),ridge OOF R2,Presence,0.571207,
+excl_fish_dishes,Nutri-Score (−points),ridge OOF R2,Macros,-0.666953,
+excl_fish_dishes,Nutri-Score (−points),ridge OOF R2,Combined,0.027107,
+excl_fish_dishes,Nutri-Score (−points),coef recovery (Spearman),Presence,0.636684,173.0
+excl_fish_dishes,NRF9.3,ridge OOF R2,Presence,0.494948,
+excl_fish_dishes,NRF9.3,ridge OOF R2,Macros,0.096465,
+excl_fish_dishes,NRF9.3,ridge OOF R2,Combined,0.364035,
+excl_fish_dishes,NRF9.3,coef recovery (Spearman),Presence,0.473425,172.0

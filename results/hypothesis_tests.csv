@@ -1,0 +1,37 @@
+run,target,comparison,mean_dMSE,rel_MSE_reduction,boot_ci_lo,boot_ci_hi,folds,t_NB,p_NB,H1,p_holm
+main,AMDR,Combined vs Macros,-0.972615,-0.490757,-1.141926,-0.813589,15,-5.06156,0.000174,True,0.000174
+main,AMDR,Presence vs Macros,-78.59059,-39.654845,-82.447673,-74.782182,15,-26.807856,0.0,False,0.0
+main,AMDR,Combined vs Presence,77.617975,0.963331,73.691596,81.59594,15,26.853693,0.0,False,0.0
+main,Food Compass,Combined vs Macros,54.446501,0.679812,49.439228,59.886206,15,17.444774,0.0,True,0.0
+main,Food Compass,Presence vs Macros,-79.309423,-0.990248,-89.930252,-68.999456,15,-9.199187,0.0,False,1e-06
+main,Food Compass,Combined vs Presence,133.755923,0.839122,124.578872,143.26669,15,14.638625,0.0,False,0.0
+main,Nutri-Score (−points),Combined vs Macros,3.470109,0.602291,2.996754,3.975614,15,7.868975,2e-06,True,5e-06
+main,Nutri-Score (−points),Presence vs Macros,-6.214132,-1.078559,-7.356561,-5.092201,15,-5.535701,7.3e-05,False,0.000147
+main,Nutri-Score (−points),Combined vs Presence,9.684241,0.808661,8.66091,10.686714,15,9.939137,0.0,False,1e-06
+main,NRF9.3,Combined vs Macros,242.540182,0.528596,201.319099,281.569665,15,14.332332,0.0,True,0.0
+main,NRF9.3,Presence vs Macros,-1057.113812,-2.303892,-1181.892747,-935.863358,15,-12.560775,0.0,False,0.0
+main,NRF9.3,Combined vs Presence,1299.653994,0.857319,1189.187678,1416.60011,15,16.418658,0.0,False,0.0
+noSUB_A_drop_dishes,AMDR,Combined vs Macros,-1.157945,-0.412408,-1.570337,-0.776833,15,-3.083319,0.008096,True,0.0093
+noSUB_A_drop_dishes,AMDR,Presence vs Macros,-61.375643,-21.859244,-67.760082,-55.206534,15,-8.99001,0.0,False,4e-06
+noSUB_A_drop_dishes,AMDR,Combined vs Presence,60.217699,0.938213,54.2829,66.988986,15,9.073598,0.0,False,4e-06
+noSUB_A_drop_dishes,Food Compass,Combined vs Macros,45.231388,0.589131,36.731149,53.52531,15,4.794786,0.000285,True,0.001427
+noSUB_A_drop_dishes,Food Compass,Presence vs Macros,-59.180663,-0.770819,-74.035308,-43.149728,15,-5.181512,0.000139,False,0.000835
+noSUB_A_drop_dishes,Food Compass,Combined vs Presence,104.412051,0.767978,89.158786,118.960965,15,6.569127,1.3e-05,False,0.0001
+noSUB_A_drop_dishes,Nutri-Score (−points),Combined vs Macros,3.601635,0.630471,2.917103,4.376256,15,7.570796,3e-06,True,2.3e-05
+noSUB_A_drop_dishes,Nutri-Score (−points),Presence vs Macros,-5.546246,-0.970878,-7.272557,-3.692924,15,-3.362146,0.00465,False,0.0093
+noSUB_A_drop_dishes,Nutri-Score (−points),Combined vs Presence,9.147881,0.812505,7.458332,10.823181,15,5.825566,4.4e-05,False,0.000308
+noSUB_A_drop_dishes,NRF9.3,Combined vs Macros,253.714283,0.53494,181.975177,324.24419,15,3.730734,0.002237,True,0.006711
+noSUB_A_drop_dishes,NRF9.3,Presence vs Macros,-627.188308,-1.322385,-781.098676,-475.123409,15,-4.417335,0.000585,False,0.00234
+noSUB_A_drop_dishes,NRF9.3,Combined vs Presence,880.902592,0.799749,754.851721,1029.486165,15,7.698829,2e-06,False,2.1e-05
+excl_fish_dishes,AMDR,Combined vs Macros,-0.853671,-0.414647,-1.033937,-0.682826,15,-4.256855,0.000797,True,0.000797
+excl_fish_dishes,AMDR,Presence vs Macros,-78.620643,-38.187814,-82.574284,-74.378713,15,-35.404332,0.0,False,0.0
+excl_fish_dishes,AMDR,Combined vs Presence,77.766973,0.963901,73.807783,81.87791,15,35.181375,0.0,False,0.0
+excl_fish_dishes,Food Compass,Combined vs Macros,57.214297,0.690312,51.690965,63.25349,15,14.826857,0.0,True,0.0
+excl_fish_dishes,Food Compass,Presence vs Macros,-73.510215,-0.886929,-85.551709,-62.277088,15,-10.480723,0.0,False,0.0
+excl_fish_dishes,Food Compass,Combined vs Presence,130.724512,0.835877,121.795797,140.838726,15,17.211032,0.0,False,0.0
+excl_fish_dishes,Nutri-Score (−points),Combined vs Macros,3.782272,0.628788,3.282394,4.327158,15,20.202789,0.0,True,0.0
+excl_fish_dishes,Nutri-Score (−points),Presence vs Macros,-5.92258,-0.984606,-7.050008,-4.824464,15,-9.597186,0.0,False,1e-06
+excl_fish_dishes,Nutri-Score (−points),Combined vs Presence,9.704852,0.812954,8.734933,10.829924,15,13.809423,0.0,False,0.0
+excl_fish_dishes,NRF9.3,Combined vs Macros,243.458328,0.515372,201.225827,284.163857,15,6.519035,1.4e-05,True,2.7e-05
+excl_fish_dishes,NRF9.3,Presence vs Macros,-1073.18944,-2.271815,-1211.750186,-946.229142,15,-8.959848,0.0,False,1e-06
+excl_fish_dishes,NRF9.3,Combined vs Presence,1316.647768,0.851878,1194.709525,1445.500316,15,10.707991,0.0,False,0.0

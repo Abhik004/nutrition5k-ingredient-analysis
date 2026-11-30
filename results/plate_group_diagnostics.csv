@@ -1,0 +1,11 @@
+diagnostic,value
+n_dishes,4768
+n_plate_groups,1279
+n_multi_scan_groups,1036
+n_dishes_in_multi_scan_groups,4525
+largest_group,11
+candidate_subset_edges,7771
+component_merges,3489
+rejected_over_5min_merges,910
+placeholder_only_scans,18
+max_gap_seconds,300

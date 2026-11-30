@@ -1,0 +1,2 @@
+ingredient,n_dishes_all,n_dishes_analytic,nutrition5k_fat_g_per_g,nutrition5k_kcal_per_g,protein_g_per_g,kcal_from_fat_alone_per_g,atwater_kcal_per_g,impossible,note
+fish,241,223,0.13,0.9000000000000001,0.18400000000000002,1.17,1.9060000000000001,True,"source-data anomaly: Nutrition5k lists 13% fat but only 0.9 kcal/g for the generic 'fish' ingredient; fat alone would supply more energy than the total, which is physically impossible."

@@ -1,0 +1,19 @@
+run,comparison,n,spearman,ci_lo,ci_hi,kendall,tertile_kappa_w
+main,AMDR vs Food Compass,4643,-0.01765,-0.046407,0.012193,-0.009132,-0.004325
+main,AMDR vs Nutri-Score (−points),4643,0.147035,0.117671,0.177454,0.106441,0.148956
+main,AMDR vs NRF9.3,4643,0.249699,0.221905,0.280215,0.174064,0.152351
+main,Food Compass vs Nutri-Score (−points),4643,0.7692,,,0.598082,
+main,Food Compass vs NRF9.3,4643,0.720671,,,0.553556,
+main,Nutri-Score (−points) vs NRF9.3,4643,0.724665,,,0.572969,
+noSUB_A_drop_dishes,AMDR vs Food Compass,2477,0.188659,0.15153,0.224234,0.122553,0.152917
+noSUB_A_drop_dishes,AMDR vs Nutri-Score (−points),2477,0.360658,0.322739,0.397034,0.254435,0.274631
+noSUB_A_drop_dishes,AMDR vs NRF9.3,2477,0.443816,0.408836,0.475565,0.302328,0.327728
+noSUB_A_drop_dishes,Food Compass vs Nutri-Score (−points),2477,0.770679,,,0.600894,
+noSUB_A_drop_dishes,Food Compass vs NRF9.3,2477,0.758614,,,0.578661,
+noSUB_A_drop_dishes,Nutri-Score (−points) vs NRF9.3,2477,0.709176,,,0.552295,
+excl_fish_dishes,AMDR vs Food Compass,4420,-0.008225,-0.035354,0.020507,-0.00278,0.000112
+excl_fish_dishes,AMDR vs Nutri-Score (−points),4420,0.139359,0.110726,0.169295,0.101036,0.134242
+excl_fish_dishes,AMDR vs NRF9.3,4420,0.256344,0.228704,0.284963,0.178137,0.159217
+excl_fish_dishes,Food Compass vs Nutri-Score (−points),4420,0.782957,,,0.611146,
+excl_fish_dishes,Food Compass vs NRF9.3,4420,0.72351,,,0.557009,
+excl_fish_dishes,Nutri-Score (−points) vs NRF9.3,4420,0.727253,,,0.575212,

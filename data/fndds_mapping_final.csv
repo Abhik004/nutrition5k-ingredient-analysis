@@ -1,0 +1,209 @@
+nutrition5k_ingredient,total_mass_g,dish_frequency,final_fndds_code,final_fndds_description,review_decision,substitute_note,reviewer,review_date,level1_category,food_compass_description,food_compass_score,health_star_rating,nutri_score,nova_category,fc_match_status
+chicken,46327.01066,394,24102000.0,"Chicken, NS as to part, baked, broiled, or roasted, NS as to skin eaten",EXACT,,Abhik,18-11-2026,5000_MPE,"Chicken, NS as to part, baked, broiled, or roasted, NS as to skin eaten",53.0,4.0,B,1.0,found
+egg whites,45919.0,187,31108010.0,"Egg, white only, raw",EXACT,,Abhik,18-11-2026,5000_MPE,"Egg, white only, raw",42.0,4.0,A,1.0,found
+olives,37266.71129,296,75510000.0,"Olives, NFS",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Olives, NFS",66.0,3.5,C,3.0,found
+scrambled eggs,34769.14289,292,32129990.0,"Egg omelet or scrambled egg, NS as to fat added in cooking",EXACT,,Abhik,18-11-2026,5000_MPE,"Egg omelet or scrambled egg, NS as to fat added in cooking",46.0,3.0,C,3.0,found
+cauliflower,29007.76674,331,75107000.0,"Cauliflower, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Cauliflower, raw",100.0,5.0,A,1.0,found
+broccoli,28518.0263,526,72201100.0,"Broccoli, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Broccoli, raw",100.0,5.0,A,1.0,found
+lemon,27993.0,57,61113010.0,"Lemon, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Lemon, raw",100.0,4.5,A,1.0,found
+berries,24202.0,268,63200100.0,"Berries, raw, NFS",EXACT,,Abhik,18-11-2026,2000_Fruit,"Berries, raw, NFS",100.0,4.5,A,1.0,found
+fish,21187.83479,241,26100100.0,"Fish, NS as to type, raw",EXACT,,Abhik,18-11-2026,5800_Seafood,"Fish, NS as to type, raw",97.0,4.5,A,1.0,found
+apple,19395.94329,238,63101000.0,"Apple, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Apple, raw",92.0,4.5,A,1.0,found
+cheese pizza,19072.0,277,58106210.0,"Pizza, cheese, from restaurant or fast food, NS as to type of crust",EXACT,,Abhik,18-11-2026,8000_Mixed,"Pizza, cheese, from restaurant or fast food, NS as to type of crust",19.0,2.5,C,4.0,found
+sweet potato,17924.63874,222,73401000.0,"Sweet potato, NFS",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Sweet potato, NFS",63.0,4.0,B,3.0,found
+carrot,17900.27603,510,73101010.0,"Carrots, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Carrots, raw",100.0,4.5,A,1.0,found
+caesar salad,17193.0,188,72116150.0,"Caesar salad, with romaine, no dressing",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Caesar salad, with romaine, no dressing",86.0,4.5,A,3.0,found
+pineapple,17048.8968,249,63141010.0,"Pineapple, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Pineapple, raw",90.0,4.5,A,1.0,found
+cantaloupe,16337.0,212,63109010.0,"Cantaloupe, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Cantaloupe, raw",100.0,4.5,A,1.0,found
+cherry tomatoes,15722.70533,501,74101000.0,"Tomatoes, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Tomatoes, raw",100.0,4.5,A,1.0,found
+beef,15451.86685,215,21000100.0,"Beef, NS as to cut, cooked, NS as to fat eaten",EXACT,,Abhik,18-11-2026,5000_MPE,"Beef, NS as to cut, cooked, NS as to fat eaten",33.0,4.0,C,1.0,found
+salmon,14524.50659,129,26137100.0,"Salmon, raw",EXACT,,Abhik,18-11-2026,5800_Seafood,"Salmon, raw",98.0,4.5,A,1.0,found
+pork,14085.93794,170,22000100.0,"Pork, NS as to cut, cooked, NS as to fat eaten",EXACT,,Abhik,18-11-2026,5000_MPE,"Pork, NS as to cut, cooked, NS as to fat eaten",36.0,3.5,C,1.0,found
+asparagus,13636.0,95,75100800.0,"Asparagus, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Asparagus, raw",100.0,5.0,A,1.0,found
+brussels sprouts,13112.4479,207,75102750.0,"Brussels sprouts, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Brussels sprouts, raw",100.0,5.0,A,1.0,found
+mixed greens,12855.94786,389,75114000.0,"Mixed salad greens, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Mixed salad greens, raw",100.0,4.5,A,1.0,found
+white rice,12832.30844,316,56205008.0,"Rice, white, cooked, fat not added in cooking",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Rice, white, cooked, fat not added in cooking",7.0,3.5,B,1.0,found
+sausage,12811.0,163,25221400.0,"Sausage, NFS",CLOSE_FORM,,Abhik,18-11-2026,5000_MPE,"Sausage, NFS",8.0,1.0,E,4.0,found
+roasted potatoes,11907.0,170,71104030.0,"Potato, roasted, NFS",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Potato, roasted, NFS",53.0,4.5,B,3.0,found
+squash,10644.3803,205,73302010.0,"Squash, winter type, raw",EXACT,"No change needed here (already winter squash, 73302010); FDC's mapping was corrected to match this instead, per review, to keep 'squash' consistent across both files and distinct from the separate 'zucchini' ingredient.",Abhik,18-11-2026,3000_Vegetables,"Squash, winter type, raw",100.0,4.5,A,1.0,found
+corn on the cob,10438.0,132,75109600.0,"Corn, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Corn, raw",67.0,4.5,A,1.0,found
+watermelon,10116.0,110,63149010.0,"Watermelon, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Watermelon, raw",99.0,4.5,A,1.0,found
+cucumbers,9557.870382,408,75111000.0,"Cucumber, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Cucumber, raw",100.0,4.5,A,1.0,found
+tofu,9554.0,136,41420010.0,Soybean curd,EXACT,,Abhik,18-11-2026,4000_LegNut,Soybean curd,97.0,4.0,A,3.0,found
+grapes,9518.0,132,63123000.0,"Grapes, raw, NS as to type",EXACT,,Abhik,18-11-2026,2000_Fruit,"Grapes, raw, NS as to type",83.0,4.0,B,1.0,found
+spinach (raw),9504.049414,451,72125100.0,"Spinach, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Spinach, raw",100.0,5.0,A,1.0,found
+arugula,9260.707052,515,75113080.0,"Lettuce, arugula, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Lettuce, arugula, raw",100.0,4.5,A,1.0,found
+potatoes,8811.0,121,71102980.0,"Potato, boiled, NFS",CLOSE_FORM,,Abhik,18-11-2026,3000_Vegetables,"Potato, boiled, NFS",53.0,4.5,B,3.0,found
+chicken thighs,8321.01802,100,24150210.0,"Chicken thigh, NS as to cooking method, skin eaten",EXACT,,Abhik,18-11-2026,5000_MPE,"Chicken thigh, NS as to cooking method, skin eaten",41.0,4.0,C,1.0,found
+pears,8101.108897,71,63137010.0,"Pear, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Pear, raw",82.0,4.5,A,1.0,found
+almonds,8029.02243,176,42100100.0,"Almonds, NFS",EXACT,,Abhik,18-11-2026,4000_LegNut,"Almonds, NFS",100.0,5.0,A,1.0,found
+olive oil,7789.381888,1653,82104000.0,Olive oil,EXACT,,Abhik,18-11-2026,7000_Fats,Oils Olive oil,81.0,3.0,D,2.0,found
+oatmeal,7599.0,68,56202960.0,"Oatmeal, NS as to regular, quick, or instant, NS as to fat added in cooking",EXACT,,Abhik,18-11-2026,1000_Grains,"Oatmeal, NS as to regular, quick, or instant, NS as to fat added in cooking",61.0,4.0,A,3.0,found
+pizza,7503.0,91,58106210.0,"Pizza, cheese, from restaurant or fast food, NS as to type of crust",CLOSE_FORM,,Abhik,18-11-2026,8000_Mixed,"Pizza, cheese, from restaurant or fast food, NS as to type of crust",19.0,2.5,C,4.0,found
+orange,7470.547696,101,61119010.0,"Orange, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Orange, raw",100.0,4.5,A,1.0,found
+steak,7470.217258,79,21001000.0,"Steak, NS as to type of meat, cooked, NS as to fat eaten",EXACT,,Abhik,18-11-2026,5000_MPE,"Steak, NS as to type of meat, cooked, NS as to fat eaten",33.0,4.0,C,1.0,found
+bell peppers,7362.677134,297,75122000.0,"Pepper, raw, NFS",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Pepper, raw, NFS",100.0,4.5,A,1.0,found
+green beans,7074.22274,161,75101800.0,"Beans, string, green, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Beans, string, green, raw",100.0,5.0,A,1.0,found
+honeydew melons,7031.0,79,63127010.0,"Honeydew melon, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Honeydew melon, raw",95.0,4.5,A,1.0,found
+quinoa,6805.164428,137,56204005.0,"Quinoa, fat not added in cooking",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Quinoa, fat not added in cooking",91.0,4.0,A,1.0,found
+wheat berry,6777.916219,306,56207130.0,"Bulgur, NS as to fat added in cooking",SUBSTITUTE,Mapped to closest 2015-16 FNDDS equivalent for wheat berry: Bulgur (cracked wheat berries) ,Abhik,18-11-2026,1000_Grains,"Bulgur, NS as to fat added in cooking",68.0,4.0,A,1.0,found
+tomatoes,6646.304373,215,74101000.0,"Tomatoes, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Tomatoes, raw",100.0,4.5,A,1.0,found
+bok choy,6360.027722,228,75104000.0,"Cabbage, Chinese, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Cabbage, Chinese, raw",100.0,4.5,A,1.0,found
+bacon,6339.0,268,22600100.0,"Bacon, NS as to type of meat, cooked",EXACT,,Abhik,18-11-2026,5000_MPE,"Bacon, NS as to type of meat, cooked",24.0,0.5,E,3.0,found
+onions,5804.28326,711,75117020.0,"Onions, mature, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Onions, mature, raw",94.0,4.5,A,1.0,found
+yam,5633.44335,102,71945010.0,"Yam, cooked, Puerto Rican",SUBSTITUTE,"Mapped to closest 2015-16 FNDDS equivalent for 'yam': Sweet potato | Corrected from Sweet potato, NFS (73401000, wrong plant/species) to true yam per review, matching FDC's 'Yam, raw' mapping. No plain raw or generic cooked yam food code exists in the FNDDS 2015-16 Food Compass table (yam was only reported in Puerto Rican preparations in NHANES 2015-16), so this is the closest valid true-yam match.",Abhik,18-11-2026,3000_Vegetables,"Yam, cooked, Puerto Rican",52.0,4.5,A,1.0,found
+mushroom,5382.312183,220,75115000.0,"Mushrooms, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Mushrooms, raw",100.0,4.5,A,1.0,found
+brown rice,5279.224732,230,56205018.0,"Rice, brown, cooked, fat not added in cooking",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Rice, brown, cooked, fat not added in cooking",65.0,3.5,B,1.0,found
+eggplant,5029.683279,95,75111200.0,"Eggplant, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Eggplant, raw",100.0,5.0,A,1.0,found
+avocado,4552.0,85,63105010.0,"Avocado, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Avocado, raw",97.0,5.0,A,1.0,found
+strawberries,4365.171562,67,63223020.0,"Strawberries, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Strawberries, raw",100.0,4.5,A,1.0,found
+lettuce,4311.99285,161,75113000.0,"Lettuce, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Lettuce, raw",100.0,4.5,A,1.0,found
+banana,4242.0,48,63107010.0,"Banana, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Banana, raw",79.0,4.5,A,1.0,found
+chicken breast,4204.041005,53,24122131.0,"Chicken breast, baked, broiled, or roasted, skin not eaten, from raw",CLOSE_FORM,,Abhik,18-11-2026,5000_MPE,"Chicken breast, baked, broiled, or roasted, skin not eaten, from raw",52.0,4.0,B,1.0,found
+pepperoni pizza,4098.0,56,58106540.0,"Pizza with pepperoni, from restaurant or fast food, NS as to type of crust",EXACT,,Abhik,18-11-2026,8000_Mixed,"Pizza with pepperoni, from restaurant or fast food, NS as to type of crust",21.0,2.0,D,4.0,found
+grilled chicken,3821.0,27,24198683.0,"Chicken fillet, grilled",EXACT,,Abhik,18-11-2026,5000_MPE,"Chicken fillet, grilled",58.0,4.0,B,2.0,found
+chicken apple sausage,3734.0,54,25221830.0,Turkey or chicken sausage,EXACT,,Abhik,18-11-2026,5000_MPE,Turkey or chicken sausage,6.0,3.0,D,4.0,found
+kale,3689.053974,217,72119190.0,"Kale, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Kale, raw",100.0,5.0,A,1.0,found
+tortilla,3488.889204,91,52215000.0,"Tortilla, NFS",EXACT,,Abhik,18-11-2026,1000_Grains,"Tortilla, NFS",1.0,3.5,A,4.0,found
+kiwi,3345.0,54,63126500.0,"Kiwi fruit, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Kiwi fruit, raw",97.0,4.5,A,1.0,found
+zucchini,3241.284955,132,75128010.0,"Squash, summer, green, raw",SUBSTITUTE,"Mapped to closest 2015-16 FNDDS equivalent for 'zucchini': Squash, summer, green, raw.",Abhik,18-11-2026,3000_Vegetables,"Squash, summer, green, raw",100.0,4.5,A,1.0,found
+ham,3237.0,75,22311000.0,"Ham, smoked or cured, cooked, NS as to fat eaten",EXACT,,Abhik,18-11-2026,5000_MPE,"Ham, smoked or cured, cooked, NS as to fat eaten",20.0,1.5,D,3.0,found
+eggs,3117.748854,47,31101010.0,"Egg, whole, raw",EXACT,,Abhik,18-11-2026,5000_MPE,"Egg, whole, raw",59.0,4.0,B,1.0,found
+tuna,3078.0,19,26153100.0,"Tuna, fresh, raw",EXACT,,Abhik,18-11-2026,5800_Seafood,"Tuna, fresh, raw",100.0,4.5,A,1.0,found
+chard,2735.725878,233,72104100.0,"Chard, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Chard, raw",100.0,4.5,A,1.0,found
+nuts,2478.0,60,42100050.0,"Nuts, NFS",EXACT,,Abhik,18-11-2026,4000_LegNut,"Nuts, NFS",90.0,4.5,C,2.0,found
+corn,2351.587005,87,75109600.0,"Corn, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Corn, raw",67.0,4.5,A,1.0,found
+hash browns,2240.0,29,71404000.0,"Potato, hash brown, NFS",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Potato, hash brown, NFS",45.0,4.0,B,4.0,found
+fried rice,2209.0,27,58150310.0,"Rice, fried, NFS",EXACT,,Abhik,18-11-2026,8000_Mixed,"Rice, fried, NFS",11.0,3.0,C,1.0,found
+millet,2077.637361,181,56202000.0,"Millet, fat not added in cooking",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Millet, fat not added in cooking",64.0,3.5,A,1.0,found
+salsa,2072.0,20,74402100.0,"Salsa, NFS",EXACT,,Abhik,18-11-2026,8600_SauceCondiment,"Salsa, NFS",77.0,4.0,C,4.0,found
+bread,2032.0,43,51000100.0,"Bread, NS as to major flour",EXACT,,Abhik,18-11-2026,1000_Grains,"Bread, NS as to major flour",6.0,3.5,B,4.0,found
+cheese,2027.079256,87,14010000.0,"Cheese, NFS",EXACT,,Abhik,18-11-2026,6000_Dairy,"Cheese, NFS",30.0,0.5,E,3.0,found
+mustard greens,1990.026114,112,72122100.0,"Mustard greens, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Mustard greens, raw",100.0,5.0,A,1.0,found
+couscous,1921.0,26,56207160.0,"Couscous, plain, cooked",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Couscous, plain, cooked",11.0,3.5,B,1.0,found
+bagels,1905.800037,28,51180010.0,Bagel,EXACT,,Abhik,18-11-2026,1000_Grains,Bagel,1.0,3.5,B,4.0,found
+noodles,1827.0,36,56112000.0,"Noodles, cooked",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Noodles, cooked",28.0,3.5,B,1.0,found
+shrimp,1818.0,39,26319110.0,"Shrimp, cooked, NS as to cooking method",CLOSE_FORM,,Abhik,18-11-2026,5800_Seafood,"Shrimp, cooked, NS as to cooking method",65.0,3.5,B,2.0,found
+vinegar,1753.897924,737,64401000.0,Vinegar,EXACT,,Abhik,18-11-2026,8600_SauceCondiment,Vinegar,34.0,3.5,B,2.0,found
+wild rice,1577.0,15,56205210.0,"Rice, wild, 100%, cooked, fat not added in cooking",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Rice, wild, 100%, cooked, fat not added in cooking",69.0,3.5,A,1.0,found
+milk,1545.076314,28,11100000.0,"Milk, NFS",EXACT,,Abhik,18-11-2026,6000_Dairy,"Milk, NFS",50.0,4.0,B,1.0,found
+mandarin oranges,1530.0,28,61125010.0,"Tangerine, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Tangerine, raw",92.0,4.5,A,1.0,found
+cottage cheese,1517.0,12,14200100.0,"Cheese, cottage, NFS",EXACT,,Abhik,18-11-2026,6000_Dairy,"Cheese, cottage, NFS",41.0,5.0,B,3.0,found
+greek yogurt,1442.922491,28,11411390.0,"Yogurt, Greek, NS as to type of milk, plain",EXACT,,Abhik,18-11-2026,6000_Dairy,"Yogurt, Greek, NS as to type of milk, plain",86.0,5.0,A,1.0,found
+chickpeas,1345.091434,44,41302020.0,"Chickpeas, dry, cooked, fat not added in cooking",CLOSE_FORM,,Abhik,18-11-2026,4000_LegNut,"Chickpeas, dry, cooked, fat not added in cooking",90.0,5.0,A,1.0,found
+pasta,1329.541514,27,56130000.0,"Pasta, cooked",CLOSE_FORM,,Abhik,18-11-2026,1000_Grains,"Pasta, cooked",21.0,3.5,A,1.0,found
+bean(seed),1302.0,30,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+turkey bacon,1289.0,36,24208500.0,"Turkey bacon, cooked",CLOSE_FORM,,Abhik,18-11-2026,5000_MPE,"Turkey bacon, cooked",27.0,0.5,E,3.0,found
+tatsoi,1216.809141,29,75104000.0,"Cabbage, Chinese, raw",SUBSTITUTE,Mapped to closest 2015-16 FNDDS equivalent for 'tatsoi': Cabbage,Abhik,18-11-2026,3000_Vegetables,"Cabbage, Chinese, raw",100.0,4.5,A,1.0,found
+turnips,1216.516551,19,75129000.0,"Turnip, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Turnip, raw",98.0,4.5,A,1.0,found
+garlic,1200.079085,981,75111500.0,"Garlic, raw",EXACT,,Abhik,18-11-2026,8600_SauceCondiment,"Garlic, raw",80.0,5.0,A,1.0,found
+country rice,1192.473575,49,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+chayote squash,1161.0,18,75128010.0,"Squash, summer, green, raw",SUBSTITUTE,Mapped to closest 2015-16 FNDDS equivalent for 'chayote squash': Squash,Abhik,18-11-2026,3000_Vegetables,"Squash, summer, green, raw",100.0,4.5,A,1.0,found
+tuna salad,1140.0,5,27450060.0,"Tuna salad, made with mayonnaise",CLOSE_FORM,,Abhik,18-11-2026,8000_Mixed,"Tuna salad, made with mayonnaise",72.0,3.5,C,4.0,found
+parmesan cheese,1121.98167,115,14108020.0,"Cheese, Parmesan, hard",EXACT,,Abhik,18-11-2026,6000_Dairy,"Cheese, Parmesan, hard",28.0,0.5,E,3.0,found
+ground turkey,1113.302751,19,24207000.0,"Turkey, ground",CLOSE_FORM,,Abhik,18-11-2026,5000_MPE,"Turkey, ground",60.0,4.0,C,1.0,found
+radishes,1094.678177,121,75125000.0,"Radish, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Radish, raw",100.0,4.5,A,1.0,found
+caesar dressing,1073.169054,53,83102000.0,Caesar dressing,EXACT,,Abhik,18-11-2026,7000_Fats,Oils Caesar dressing,35.0,0.5,D,4.0,found
+yogurt,1047.0,8,11400000.0,"Yogurt, NFS",EXACT,,Abhik,18-11-2026,6000_Dairy,"Yogurt, NFS",84.0,5.0,A,1.0,found
+pepper,1045.670839,747,75122000.0,"Pepper, raw, NFS",CLOSE_FORM,"Nutrition5k ""pepper"" is bell pepper, not black pepper; the bell-pepper FNDDS match is applied.",OpenAI-assisted review,24-11-2026,3000_Vegetables,"Pepper, raw, NFS",100.0,4.5,A,1.0,found
+blueberries,1022.369737,174,63203010.0,"Blueberries, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Blueberries, raw",95.0,4.5,A,1.0,found
+shallots,1013.332444,412,75117020.0,"Onions, mature, raw",SUBSTITUTE,Mapped to closest 2015-16 FNDDS equivalent for 'shallots': Onions,Abhik,18-11-2026,3000_Vegetables,"Onions, mature, raw",94.0,4.5,A,1.0,found
+raspberries,1000.629403,71,63219000.0,"Raspberries, raw, NS as to color",EXACT,,Abhik,18-11-2026,2000_Fruit,"Raspberries, raw, NS as to color",100.0,5.0,A,1.0,found
+cabbage,997.315579,77,75103000.0,"Cabbage, green, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Cabbage, green, raw",100.0,4.5,A,1.0,found
+chilaquiles,916.0,7,58100360.0,"Chilaquiles, tortilla casserole with salsa, cheese, and egg",EXACT,,Abhik,18-11-2026,8000_Mixed,"Chilaquiles, tortilla casserole with salsa, cheese, and egg",26.0,2.5,C,2.0,found
+waffles,910.9375,12,55200010.0,"Waffle, NFS",EXACT,,Abhik,18-11-2026,1000_Grains,"Waffle, NFS",26.0,3.0,C,4.0,found
+lentils,839.478171,22,41305000.0,"Lentils, dry, cooked, fat not added in cooking",CLOSE_FORM,,Abhik,18-11-2026,4000_LegNut,"Lentils, dry, cooked, fat not added in cooking",100.0,5.0,A,1.0,found
+lemon juice,823.641842,589,61204000.0,"Lemon juice, 100%, NS as to form",EXACT,,Abhik,18-11-2026,8600_SauceCondiment,"Lemon juice, 100%, NS as to form",100.0,4.5,A,1.0,found
+brownies,809.0,15,53204000.0,"Cookie, brownie, NS as to icing",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Cookie, brownie, NS as to icing",1.0,1.5,D,4.0,found
+potato chips,801.0,48,71200010.0,"Potato chips, NFS",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Potato chips, NFS",52.0,3.5,C,4.0,found
+grapefruit juice,717.0,3,61201020.0,"Grapefruit juice, 100%, NS as to form",EXACT,,Abhik,18-11-2026,10000_Beverages,"Grapefruit juice, 100%, NS as to form",90.0,4.0,B,1.0,found
+salt,696.730614,1430,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+artichokes,678.000423,40,75201010.0,"Artichoke, cooked, NS as to form, fat not added in cooking",SUBSTITUTE,"Corrected from Artichoke, Jerusalem, raw (75100750, wrong plant species) to globe artichoke per review, matching FDC's globe/French artichoke mapping. No raw globe-artichoke food code exists in the FNDDS 2015-16 Food Compass table (globe artichoke was only reported cooked in NHANES 2015-16), so the closest valid globe-artichoke match, cooked with no added fat, NS as to form, was used instead.",Abhik,18-11-2026,3000_Vegetables,"Artichoke, cooked, NS as to form, fat not added in cooking",86.0,4.5,A,1.0,found
+rice noodles,666.602365,18,56117090.0,"Rice noodles, cooked",EXACT,,Abhik,18-11-2026,1000_Grains,"Rice noodles, cooked",1.0,3.5,B,1.0,found
+blackberries,610.838706,57,63201010.0,"Blackberries, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Blackberries, raw",100.0,5.0,A,1.0,found
+tempeh,606.0,3,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+vinaigrette,599.008902,86,83106000.0,"Italian dressing, made with vinegar and oil",SUBSTITUTE,"Mapped to closest 2015-16 FNDDS equivalent for 'vinaigrette': Italian dressing, made with vinegar and oil.",Abhik,18-11-2026,7000_Fats,"Oils Italian dressing, made with vinegar and oil",29.0,1.5,D,4.0,found
+white beans,594.910313,23,41101120.0,"White beans, dry, cooked, fat not added in cooking",EXACT,,Abhik,18-11-2026,4000_LegNut,"White beans, dry, cooked, fat not added in cooking",92.0,5.0,A,1.0,found
+bulgur,586.482764,38,56207120.0,"Bulgur, fat added in cooking",EXACT,,Abhik,18-11-2026,1000_Grains,"Bulgur, fat added in cooking",62.0,4.0,A,4.0,found
+chia seeds,525.001161,29,43108010.0,Chia seeds,EXACT,,Abhik,18-11-2026,4000_LegNut,Chia seeds,100.0,5.0,A,1.0,found
+kimchi,522.0,8,75502520.0,Kimchi,EXACT,,Abhik,18-11-2026,3000_Vegetables,Kimchi,100.0,4.0,A,3.0,found
+biscuits,476.0,4,52101000.0,"Biscuit, baking powder or buttermilk type, NS as to made from mix, refrigerated dough, or home recipe",EXACT,,Abhik,18-11-2026,1000_Grains,"Biscuit, baking powder or buttermilk type, NS as to made from mix, refrigerated dough, or home recipe",9.0,2.0,D,4.0,found
+parsley,472.805114,512,75119000.0,"Parsley, raw",EXACT,,Abhik,18-11-2026,,,,,,,not_found_in_2015_16
+chicken salad,432.0,6,25240110.0,Chicken salad spread,EXACT,,Abhik,18-11-2026,5000_MPE,Chicken salad spread,21.0,3.0,D,4.0,found
+sugar,412.62529,50,91101000.0,"Sugar, NFS",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Sugar, NFS",1.0,0.5,D,2.0,found
+greek salad,395.0,5,75146000.0,"Greek Salad, no dressing",EXACT,,Abhik,18-11-2026,8000_Mixed,"Greek Salad, no dressing",100.0,4.5,A,3.0,found
+pilaf,394.0,7,58162310.0,Rice pilaf,EXACT,,Abhik,18-11-2026,8000_Mixed,Rice pilaf,25.0,3.0,C,3.0,found
+granola,392.096752,48,57227000.0,"Cereal, granola",EXACT,,Abhik,18-11-2026,1000_Grains,"Cereal, granola",56.0,3.0,C,4.0,found
+black beans,390.870271,13,41102000.0,"Black, brown, or Bayo beans, dry, cooked, NS as to fat added in cooking",SUBSTITUTE,"Mapped to closest 2015-16 FNDDS equivalent for black beans: 'Black, brown, or Bayo beans, dry, cooked, NS as to fat added in cooking'.",Abhik,18-11-2026,4000_LegNut,"Black, brown, or Bayo beans, dry, cooked, NS as to fat added in cooking",94.0,5.0,A,2.0,found
+cream cheese,381.200012,24,14301010.0,"Cheese, cream",EXACT,,Abhik,18-11-2026,7000_Fats,"Oils Cheese, cream",12.0,1.0,D,3.0,found
+celery,379.555047,32,75109000.0,"Celery, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Celery, raw",100.0,4.5,A,1.0,found
+frozen yogurt,379.0,4,11459990.0,"Yogurt, frozen, NS as to flavor, NS as to type of milk",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Yogurt, frozen, NS as to flavor, NS as to type of milk",20.0,3.0,B,4.0,found
+spinach (cooked),360.132611,152,72125211.0,"Spinach, cooked, from fresh, fat not added in cooking",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Spinach, cooked, from fresh, fat not added in cooking",100.0,4.5,A,1.0,found
+parsnips,354.0,6,75222020.0,"Parsnips, cooked, fat added in cooking, NS as to type of fat",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Parsnips, cooked, fat added in cooking, NS as to type of fat",48.0,4.5,B,3.0,found
+roast chicken,345.0,3,24102000.0,"Chicken, NS as to part, baked, broiled, or roasted, NS as to skin eaten",EXACT,,Abhik,18-11-2026,5000_MPE,"Chicken, NS as to part, baked, broiled, or roasted, NS as to skin eaten",53.0,4.0,B,1.0,found
+feta cheese,344.0851,38,14104400.0,"Cheese, Feta",EXACT,,Abhik,18-11-2026,6000_Dairy,"Cheese, Feta",33.0,0.5,D,3.0,found
+tomatillo,340.794692,35,74101000.0,"Tomatoes, raw",SUBSTITUTE,"Mapped to closest 2015-16 FNDDS equivalent for 'tomatillo': Tomatoes, raw.",Abhik,18-11-2026,3000_Vegetables,"Tomatoes, raw",100.0,4.5,A,1.0,found
+figs,313.077271,39,63119010.0,"Fig, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Fig, raw",73.0,4.5,A,1.0,found
+garden salad,311.0,11,75143000.0,"Lettuce, salad with assorted vegetables including tomatoes and/or carrots, no dressing",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Lettuce, salad with assorted vegetables including tomatoes and/or carrots, no dressing",100.0,4.5,A,1.0,found
+fruit salad,310.0,2,63311050.0,"Fruit salad, fresh or raw, including citrus fruits, no dressing",EXACT,,Abhik,18-11-2026,2000_Fruit,"Fruit salad, fresh or raw, including citrus fruits, no dressing",99.0,4.5,A,1.0,found
+lime,294.255942,249,61116010.0,"Lime, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Lime, raw",100.0,4.5,A,1.0,found
+sandwiches,286.0,5,27500050.0,"Sandwich, NFS",EXACT,,Abhik,18-11-2026,8000_Mixed,"Sandwich, NFS",8.0,2.0,D,4.0,found
+walnuts,276.649898,88,42116000.0,"Walnuts, NFS",EXACT,,Abhik,18-11-2026,4000_LegNut,"Walnuts, NFS",100.0,4.5,A,1.0,found
+soy sauce,268.705771,123,41420300.0,Soy sauce,EXACT,,Abhik,18-11-2026,8600_SauceCondiment,Soy sauce,56.0,0.5,C,3.0,found
+cream,263.478876,82,12100100.0,"Cream, NS as to light, heavy, or half and half",EXACT,,Abhik,18-11-2026,7000_Fats,"Oils Cream, NS as to light, heavy, or half and half",27.0,2.5,D,2.0,found
+cookies,259.0,9,53201000.0,"Cookie, NFS",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Cookie, NFS",6.0,1.0,E,4.0,found
+mayonnaise,256.142499,55,83107000.0,"Mayonnaise, regular",EXACT,,Abhik,18-11-2026,8600_SauceCondiment,"Mayonnaise, regular",46.0,0.5,E,4.0,found
+jalapenos,251.101917,228,75121000.0,"Pepper, hot chili, raw",EXACT,,Abhik,18-11-2026,8600_SauceCondiment,"Pepper, hot chili, raw",100.0,4.5,A,1.0,found
+banana with peel,248.0,2,63107010.0,"Banana, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Banana, raw",79.0,4.5,A,1.0,found
+vegetable oil,244.920642,8,82101000.0,"Vegetable oil, NFS",EXACT,,Abhik,18-11-2026,7000_Fats,"Oils Vegetable oil, NFS",85.0,3.0,D,2.0,found
+pasta salad,228.0,2,58148110.0,"Macaroni or pasta salad, made with mayonnaise",CLOSE_FORM,,Abhik,18-11-2026,8000_Mixed,"Macaroni or pasta salad, made with mayonnaise",46.0,3.5,B,3.0,found
+ketchup,212.664931,16,74401010.0,Tomato catsup,EXACT,,Abhik,18-11-2026,8600_SauceCondiment,Tomato catsup,11.0,2.5,D,4.0,found
+sour cream,199.246034,53,12310100.0,Sour cream,EXACT,,Abhik,18-11-2026,7000_Fats,Oils Sour cream,28.0,2.5,C,2.0,found
+mustard,197.818194,392,75506010.0,Mustard,EXACT,,Abhik,18-11-2026,8600_SauceCondiment,Mustard,69.0,3.0,C,3.0,found
+buttermilk,195.936518,8,11115300.0,"Buttermilk, whole",EXACT,,Abhik,18-11-2026,6000_Dairy,"Buttermilk, whole",40.0,4.0,B,1.0,found
+cod,192.0,2,26109110.0,"Cod, cooked, NS as to cooking method",CLOSE_FORM,,Abhik,18-11-2026,5800_Seafood,"Cod, cooked, NS as to cooking method",91.0,4.0,B,2.0,found
+cilantro,190.654235,180,75109550.0,"Cilantro, raw",EXACT,,Abhik,18-11-2026,,,,,,,not_found_in_2015_16
+mangos,190.471338,18,63129010.0,"Mango, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Mango, raw",90.0,4.0,A,1.0,found
+succotash,168.0,2,75301110.0,"Beans, lima and corn, cooked, fat not added in cooking",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Beans, lima and corn, cooked, fat not added in cooking",50.0,4.5,A,1.0,found
+goat cheese,158.795918,23,14104700.0,"Cheese, goat",EXACT,,Abhik,18-11-2026,6000_Dairy,"Cheese, goat",27.0,0.5,D,3.0,found
+pepperoni,156.0,2,25221250.0,"Pepperoni, NFS",EXACT,,Abhik,18-11-2026,5000_MPE,"Pepperoni, NFS",1.0,0.5,E,4.0,found
+cranberries,146.610601,58,63207010.0,"Cranberries, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Cranberries, raw",100.0,5.0,A,1.0,found
+chili,140.973406,126,27111400.0,"Chili con carne, NS as to beans",EXACT,,Abhik,18-11-2026,8000_Mixed,"Chili con carne, NS as to beans",60.0,4.5,A,1.0,found
+snow peas,140.846928,29,75127750.0,"Snowpeas, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Snowpeas, raw",100.0,5.0,A,1.0,found
+jicama,112.864162,29,75111800.0,"Jicama, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Jicama, raw",81.0,5.0,A,1.0,found
+green onions,98.227676,119,75117010.0,"Onions, young green, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Onions, young green, raw",100.0,5.0,A,1.0,found
+hominy,98.043681,14,75217520.0,"Hominy, cooked, fat added in cooking",EXACT,,Abhik,18-11-2026,1000_Grains,"Hominy, cooked, fat added in cooking",24.0,4.0,C,3.0,found
+flour,97.96826,8,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+sun dried tomatoes,86.438444,23,74206000.0,"Tomatoes, red, dried",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Tomatoes, red, dried",100.0,5.0,A,1.0,found
+pumpkin seeds,84.702083,37,43101050.0,"Pumpkin seeds, NFS",EXACT,,Abhik,18-11-2026,4000_LegNut,"Pumpkin seeds, NFS",100.0,5.0,B,1.0,found
+nopales,84.648121,29,75105500.0,"Cactus, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Cactus, raw",100.0,4.5,A,1.0,found
+thyme,84.54839,305,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+toast,84.0,1,51000110.0,"Bread, NS as to major flour, toasted",EXACT,,Abhik,18-11-2026,1000_Grains,"Bread, NS as to major flour, toasted",6.0,3.5,B,4.0,found
+wheat bread,82.0,1,51300110.0,"Bread, whole wheat",EXACT,,Abhik,18-11-2026,1000_Grains,"Bread, whole wheat",61.0,4.0,A,4.0,found
+blue cheese,70.365954,9,14101010.0,"Cheese, Blue or Roquefort",EXACT,,Abhik,18-11-2026,6000_Dairy,"Cheese, Blue or Roquefort",26.0,0.5,E,3.0,found
+orange with peel,67.0,1,61119010.0,"Orange, raw",EXACT,,Abhik,18-11-2026,2000_Fruit,"Orange, raw",100.0,4.5,A,1.0,found
+pecans,64.177526,36,42112000.0,"Pecans, NFS",EXACT,,Abhik,18-11-2026,4000_LegNut,"Pecans, NFS",95.0,4.5,A,1.0,found
+pesto,62.352943,9,81302070.0,Pesto sauce,EXACT,,Abhik,18-11-2026,8600_SauceCondiment,Pesto sauce,61.0,2.0,E,2.0,found
+chive,57.592242,156,75109500.0,"Chives, raw",EXACT,,Abhik,18-11-2026,,,,,,,not_found_in_2015_16
+baby carrots,57.0,3,73101010.0,"Carrots, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Carrots, raw",100.0,4.5,A,1.0,found
+mozzarella cheese,54.0,2,14107010.0,"Cheese, Mozzarella, NFS",EXACT,,Abhik,18-11-2026,6000_Dairy,"Cheese, Mozzarella, NFS",37.0,0.5,D,3.0,found
+rosemary,51.244177,151,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+basil,49.96559,153,75109400.0,"Basil, raw",EXACT,,Abhik,18-11-2026,,,,,,,not_found_in_2015_16
+butter,46.699758,45,81100500.0,"Butter, NFS",EXACT,,Abhik,18-11-2026,7000_Fats,"Oils Butter, NFS",3.0,0.5,E,2.0,found
+beets,43.356958,15,75102500.0,"Beets, raw",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Beets, raw",90.0,4.5,A,1.0,found
+ginger,41.686163,79,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+syrup,38.0625,1,91300010.0,"Syrup, NFS",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Syrup, NFS",1.0,2.0,D,4.0,found
+wine,36.511272,49,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+celery root,34.15768,16,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+croutons,32.336048,45,51185000.0,Croutons,EXACT,,Abhik,18-11-2026,9000_SavorySweet,Croutons,11.0,1.5,D,4.0,found
+raisins,26.554997,8,62125100.0,Raisins,EXACT,,Abhik,18-11-2026,2000_Fruit,Raisins,68.0,3.0,C,1.0,found
+orange juice,21.689346,34,61210000.0,"Orange juice, 100%, NFS",EXACT,,Abhik,18-11-2026,10000_Beverages,"Orange juice, 100%, NFS",82.0,3.0,D,1.0,found
+cereal,15.0,3,57100100.0,"Cereal, ready-to-eat, NFS",EXACT,,Abhik,18-11-2026,1000_Grains,"Cereal, ready‐to‐eat, NFS",67.0,2.5,C,4.0,found
+oregano,14.593676,45,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+ice cream cones,12.0,2,13120740.0,"Ice cream cone, no topping, NS as to flavor",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Ice cream cone, no topping, NS as to flavor",8.0,2.0,D,4.0,found
+white wine,11.674938,45,93401020.0,"Wine, table, white",EXACT,,Abhik,18-11-2026,,,,,,,not_found_in_2015_16
+tortilla chips,11.174055,6,54401075.0,"Tortilla chips, plain",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Tortilla chips, plain",19.0,3.5,B,4.0,found
+brown sugar,10.0,1,91102010.0,"Sugar, brown",EXACT,,Abhik,18-11-2026,9000_SavorySweet,"Sugar, brown",7.0,0.5,D,2.0,found
+pickles,9.507693,10,75511100.0,"Pickles, NS as to vegetable",EXACT,,Abhik,18-11-2026,3000_Vegetables,"Pickles, NS as to vegetable",99.0,3.5,B,3.0,found
+unknown_ingredient,9.0,1,,,NO_MATCH,,Abhik,18-11-2026,,,,,,,no_code_assigned
+sunflower seeds,8.281149,4,43102400.0,"Sunflower seeds, NFS",EXACT,,Abhik,18-11-2026,4000_LegNut,"Sunflower seeds, NFS",100.0,5.0,A,1.0,found

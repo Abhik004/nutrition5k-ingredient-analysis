@@ -1,0 +1,6 @@
+scheme,n_ingredients,n_strata,min_size,median_size,share_of_variance_between_strata_kcal,share_between_fat,share_between_protein,share_between_FC_score
+efp_k12,191,11,4,9.0,0.945941,0.93448,0.909443,0.528135
+efp_k24,191,20,3,5.5,0.963337,0.959268,0.950738,0.532507
+efp_k48,191,26,3,5.0,0.975236,0.968036,0.962212,0.623225
+efp_k96,191,38,3,4.0,0.978322,0.975465,0.968423,0.608885
+food_group,191,12,2,11.0,0.498865,0.462521,0.732481,0.679752

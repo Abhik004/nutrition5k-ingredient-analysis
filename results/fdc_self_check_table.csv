@@ -1,0 +1,210 @@
+key,mass,review_decision,sr28_match,selected_fdc_description,kcal_pg_n5k,kcal_pg_fdc,kcal_rel_diff,fat_pg_n5k,fat_pg_fdc,carb_pg_n5k,carb_pg_fdc,protein_pg_n5k,protein_pg_fdc,flag_kcal,flag_fat,flag_carb,flag_protein,flag_any
+chicken,46327.0107,CLOSE_FORM,renamed_same_record,"Chicken, broilers or fryers, meat only, cooked, roasted",1.65,1.9,0.1515,0.036,0.0741,0.0,0.0,0.31,0.2893,False,True,False,False,True
+egg whites,45919.0,EXACT,exact_description,"Egg, white, raw, fresh",0.52,0.52,0.0,0.002,0.0017,0.007,0.0073,0.1,0.109,False,False,False,False,False
+olives,37266.7113,EXACT,exact_description,"Olives, ripe, canned (small-extra large)",1.15,1.15,0.0,0.107,0.1068,0.063,0.0626,0.008,0.0084,False,False,False,False,False
+scrambled eggs,34769.1429,EXACT,exact_description,"Egg, whole, cooked, scrambled",1.48,1.49,0.0068,0.11,0.1098,0.016,0.0161,0.1,0.0999,False,False,False,False,False
+cauliflower,29007.7667,EXACT,exact_description,"Cauliflower, raw",0.25,0.25,0.0,0.003,0.0028,0.05,0.0497,0.018,0.0192,False,False,False,False,False
+broccoli,28518.0263,EXACT,exact_description,"Broccoli, raw",0.35,0.34,-0.0286,0.004,0.0037,0.07,0.0664,0.024,0.0282,False,False,False,False,False
+lemon,27993.0,SUBSTITUTE,exact_description,"Lemon juice, raw",0.29,0.22,-0.2414,0.003,0.0024,0.09,0.069,0.011,0.0035,False,False,False,False,False
+berries,24202.0,SUBSTITUTE,exact_description,"Blueberries, raw",0.57,0.57,0.0,0.003,0.0033,0.14,0.1449,0.007,0.0074,False,False,False,False,False
+fish,21187.8348,SUBSTITUTE,exact_description,"Fish, salmon, chinook, cooked, dry heat",0.9,2.31,1.5667,0.13,0.1338,0.0,0.0,0.184,0.2572,True,False,False,True,True
+apple,19395.9433,EXACT,renamed_same_record,"Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",0.52,0.52,0.0,0.002,0.0017,0.14,0.1381,0.003,0.0026,False,False,False,False,False
+cheese pizza,19072.0,SUBSTITUTE,exact_description,"PIZZA HUT 12"" Cheese Pizza, Pan Crust",2.659,2.8,0.053,0.094,0.1256,0.335,0.2993,0.112,0.1173,False,True,False,False,True
+sweet potato,17924.6387,EXACT,exact_description,"Sweet potato, cooked, baked in skin, flesh, without salt",0.76,0.9,0.1842,0.0,0.0015,0.18,0.2071,0.01,0.0201,False,False,False,False,False
+carrot,17900.276,EXACT,exact_description,"Carrots, raw",0.41,0.41,-0.0,0.002,0.0024,0.1,0.0958,0.009,0.0093,False,False,False,False,False
+caesar salad,17193.0,SUBSTITUTE,exact_description,"Lettuce, cos or romaine, raw",0.44,0.17,-0.6136,0.021,0.003,0.043,0.0329,0.032,0.0123,True,False,False,False,True
+pineapple,17048.8968,EXACT,renamed_same_record,"Pineapple, raw",0.5,0.5,0.0,0.001,0.0012,0.13,0.1312,0.005,0.0054,False,False,False,False,False
+cantaloupe,16337.0,EXACT,exact_description,"Melons, cantaloupe, raw",0.34,0.34,0.0,0.002,0.0019,0.08,0.0816,0.008,0.0084,False,False,False,False,False
+cherry tomatoes,15722.7053,SUBSTITUTE,proxy_nearest_sr28,"Tomatoes, grape, raw",0.18,0.18,0.0,0.002,0.002,0.039,0.0389,0.009,0.0088,False,False,False,False,False
+beef,15451.8669,CLOSE_FORM,exact_description,"Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",2.5,2.32,-0.072,0.15,0.1402,0.0,0.0,0.26,0.2462,False,False,False,False,False
+salmon,14524.5066,CLOSE_FORM,exact_description,"Fish, salmon, chinook, cooked, dry heat",1.78,2.31,0.2978,0.08,0.1338,0.0,0.0,0.24,0.2572,False,True,False,False,True
+pork,14085.9379,CLOSE_FORM,exact_description,"Pork, fresh, loin, whole, separable lean and fat, cooked, roasted",2.38,2.48,0.042,0.14,0.1465,0.0,0.0,0.26,0.2709,False,False,False,False,False
+asparagus,13636.0,EXACT,exact_description,"Asparagus, raw",0.204,0.2,-0.0196,0.001,0.0012,0.039,0.0388,0.022,0.022,False,False,False,False,False
+brussels sprouts,13112.4479,EXACT,exact_description,"Brussels sprouts, raw",0.43,0.43,0.0,0.003,0.003,0.09,0.0895,0.034,0.0338,False,False,False,False,False
+mixed greens,12855.9479,SUBSTITUTE,exact_description,"Lettuce, green leaf, raw",0.28,0.15,-0.4643,0.004,0.0015,0.053,0.0287,0.022,0.0136,True,False,True,False,True
+white rice,12832.3084,CLOSE_FORM,exact_description,"Rice, white, long-grain, regular, enriched, cooked",1.3,1.3,0.0,0.003,0.0028,0.28,0.2817,0.027,0.0269,False,False,False,False,False
+sausage,12811.0,CLOSE_FORM,proxy_nearest_sr28,"Sausage, smoked link sausage, pork",3.446,3.09,-0.1033,0.273,0.2823,0.042,0.0094,0.193,0.1198,False,False,True,True,True
+roasted potatoes,11907.0,CLOSE_FORM,manual_fndds_2021_23,"Potato, roasted, from fresh, peel eaten, made with oil",1.41,1.31,-0.0709,0.068,0.0487,0.18,0.2007,0.021,0.0237,False,False,False,False,False
+squash,10644.3803,SUBSTITUTE,exact_description,"Squash, winter, all varieties, raw",0.205,0.34,0.6585,0.003,0.0013,0.034,0.0859,0.009,0.0095,True,False,True,False,True
+corn on the cob,10438.0,CLOSE_FORM,exact_description,"Corn, sweet, yellow, raw",1.061,0.86,-0.1894,0.024,0.0135,0.22,0.187,0.031,0.0327,False,False,False,False,False
+watermelon,10116.0,EXACT,exact_description,"Watermelon, raw",0.3,0.3,-0.0,0.002,0.0015,0.076,0.0755,0.006,0.0061,False,False,False,False,False
+cucumbers,9557.8704,EXACT,exact_description,"Cucumber, with peel, raw",0.1,0.15,0.5,0.0,0.0011,0.02,0.0363,0.01,0.0065,True,False,False,False,True
+tofu,9554.0,CLOSE_FORM,exact_description,"Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",0.73,0.61,-0.1644,0.048,0.0369,0.019,0.0118,0.08,0.0717,False,False,False,False,False
+grapes,9518.0,CLOSE_FORM,exact_description,"Grapes, red or green (European type, such as Thompson seedless), raw",0.69,0.69,-0.0,0.002,0.0016,0.18,0.181,0.007,0.0072,False,False,False,False,False
+spinach (raw),9504.0494,EXACT,exact_description,"Spinach, raw",0.23,0.23,0.0,0.004,0.0039,0.036,0.0363,0.029,0.0286,False,False,False,False,False
+arugula,9260.7071,EXACT,exact_description,"Arugula, raw",0.25,0.25,0.0,0.007,0.0066,0.037,0.0365,0.026,0.0258,False,False,False,False,False
+potatoes,8811.0,EXACT,exact_description,"Potatoes, boiled, cooked without skin, flesh, without salt",0.77,0.86,0.1169,0.001,0.001,0.17,0.2001,0.02,0.0171,False,False,False,False,False
+chicken thighs,8321.018,CLOSE_FORM,exact_description,"Chicken, broilers or fryers, thigh, meat only, cooked, roasted",1.772,1.79,0.0102,0.083,0.0815,0.0,0.0,0.239,0.2476,False,False,False,False,False
+pears,8101.1089,EXACT,exact_description,"Pears, raw",0.572,0.57,-0.0035,0.001,0.0014,0.152,0.1523,0.004,0.0036,False,False,False,False,False
+almonds,8029.0224,EXACT,exact_description,"Nuts, almonds",5.781,5.79,0.0016,0.495,0.4993,0.227,0.2155,0.224,0.2115,False,False,False,False,False
+olive oil,7789.3819,EXACT,exact_description,"Oil, olive, salad or cooking",8.84,8.84,0.0,1.0,1.0,0.0,0.0,0.0,0.0,False,False,False,False,False
+oatmeal,7599.0,CLOSE_FORM,exact_description,"Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",0.68,0.71,0.0441,0.014,0.0152,0.12,0.12,0.024,0.0254,False,False,False,False,False
+pizza,7503.0,SUBSTITUTE,exact_description,"PIZZA HUT 12"" Cheese Pizza, Pan Crust",2.66,2.8,0.0526,0.097,0.1256,0.33,0.2993,0.11,0.1173,False,False,False,False,False
+orange,7470.5477,EXACT,exact_description,"Oranges, raw, all commercial varieties",0.47,0.47,-0.0,0.001,0.0012,0.12,0.1175,0.009,0.0094,False,False,False,False,False
+steak,7470.2173,CLOSE_FORM,exact_description,"Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8"" fat, all grades, cooked, broiled",2.71,2.67,-0.0148,0.19,0.1712,0.0,0.0,0.25,0.2646,False,False,False,False,False
+bell peppers,7362.6771,CLOSE_FORM,proxy_nearest_sr28,"Peppers, bell, green, raw",0.4,0.2,-0.5,0.002,0.0017,0.09,0.0464,0.02,0.0086,True,False,True,False,True
+green beans,7074.2227,EXACT,exact_description,"Beans, snap, green, raw",0.31,0.31,0.0,0.001,0.0022,0.07,0.0697,0.018,0.0183,False,False,False,False,False
+honeydew melons,7031.0,EXACT,exact_description,"Melons, honeydew, raw",0.36,0.36,0.0,0.001,0.0014,0.09,0.0909,0.005,0.0054,False,False,False,False,False
+quinoa,6805.1644,EXACT,exact_description,"Quinoa, cooked",1.2,1.2,0.0,0.019,0.0192,0.21,0.213,0.044,0.044,False,False,False,False,False
+wheat berry,6777.9162,SUBSTITUTE,exact_description,"Bulgur, cooked",0.91,0.83,-0.0879,0.005,0.0024,0.191,0.1858,0.042,0.0308,False,False,False,False,False
+tomatoes,6646.3044,CLOSE_FORM,proxy_nearest_sr28,"Tomato, roma",0.34,0.18,-0.4706,0.007,0.002,0.068,0.0389,0.007,0.0088,True,False,True,False,True
+bok choy,6360.0277,EXACT,proxy_nearest_sr28,"Cabbage, bok choy, raw",0.13,0.13,0.0,0.002,0.002,0.022,0.0218,0.015,0.015,False,False,False,False,False
+bacon,6339.0,EXACT,exact_description,"Pork, cured, bacon, pre-sliced, cooked, pan-fried",5.41,4.68,-0.1349,0.42,0.3509,0.014,0.017,0.37,0.3392,False,False,False,False,False
+onions,5804.2833,EXACT,exact_description,"Onions, raw",0.4,0.4,0.0,0.001,0.001,0.09,0.0934,0.011,0.011,False,False,False,False,False
+yam,5633.4433,EXACT,exact_description,"Yam, raw",1.241,1.18,-0.0492,0.002,0.0017,0.294,0.2788,0.016,0.0153,False,False,False,False,False
+mushroom,5382.3122,EXACT,exact_description,"Mushrooms, white, raw",0.22,0.22,0.0,0.003,0.0034,0.033,0.0326,0.031,0.0309,False,False,False,False,False
+brown rice,5279.2247,CLOSE_FORM,exact_description,"Rice, brown, long-grain, cooked",1.11,1.23,0.1081,0.009,0.0097,0.23,0.2558,0.026,0.0274,False,False,False,False,False
+eggplant,5029.6833,EXACT,exact_description,"Eggplant, raw",0.248,0.25,0.0081,0.002,0.0018,0.059,0.0588,0.01,0.0098,False,False,False,False,False
+avocado,4552.0,EXACT,proxy_nearest_sr28,"Avocado, Hass, peeled, raw",1.6,1.6,0.0,0.15,0.1466,0.09,0.0853,0.02,0.02,False,False,False,False,False
+strawberries,4365.1716,EXACT,exact_description,"Strawberries, raw",0.33,0.32,-0.0303,0.003,0.003,0.08,0.0768,0.007,0.0067,False,False,False,False,False
+lettuce,4311.9928,CLOSE_FORM,proxy_nearest_sr28,"Lettuce, iceberg, raw",0.15,0.14,-0.0667,0.002,0.0014,0.029,0.0297,0.014,0.009,False,False,False,False,False
+banana,4242.0,EXACT,exact_description,"Bananas, raw",0.89,0.89,0.0,0.003,0.0033,0.23,0.2284,0.011,0.0109,False,False,False,False,False
+chicken breast,4204.041,EXACT,exact_description,"Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",1.652,1.2,-0.2736,0.036,0.0262,0.0,0.0,0.311,0.225,False,False,False,False,False
+pepperoni pizza,4098.0,SUBSTITUTE,exact_description,"PIZZA HUT 12"" Pepperoni Pizza, Pan Crust",2.82,2.98,0.0567,0.12,0.1421,0.32,0.3049,0.12,0.1197,False,False,False,False,False
+grilled chicken,3821.0,CLOSE_FORM,exact_description,"Chicken, roasting, meat only, cooked, roasted",2.262,1.67,-0.2617,0.149,0.0663,0.001,0.0,0.226,0.2501,False,True,False,False,True
+chicken apple sausage,3734.0,SUBSTITUTE,exact_description,"Sausage, chicken, beef, pork, skinless, smoked",1.6,2.16,0.35,0.1,0.143,0.03,0.081,0.14,0.136,True,True,True,False,True
+kale,3689.054,EXACT,exact_description,"Kale, raw",0.49,0.49,-0.0,0.007,0.0093,0.09,0.0875,0.033,0.0428,False,False,False,False,False
+deprecated,3619.0,NO_MATCH,no_fdc_match,,0.4826,,,0.0018,,0.0154,,0.1172,,False,False,False,False,False
+tortilla,3488.8892,CLOSE_FORM,proxy_nearest_sr28,"Tortilla, corn, shelf stable",2.18,2.18,0.0,0.029,0.0285,0.45,0.4464,0.06,0.057,False,False,False,False,False
+kiwi,3345.0,EXACT,proxy_nearest_sr28,"Kiwifruit (kiwi), green, peeled, raw",0.61,0.61,0.0,0.005,0.0052,0.15,0.1466,0.011,0.0114,False,False,False,False,False
+zucchini,3241.285,EXACT,exact_description,"Squash, summer, zucchini, includes skin, raw",0.15,0.17,0.1333,0.004,0.0032,0.027,0.0311,0.011,0.0121,False,False,False,False,False
+ham,3237.0,CLOSE_FORM,exact_description,"Ham, chopped, canned",1.45,2.39,0.6483,0.06,0.1883,0.015,0.0026,0.21,0.1606,True,True,False,False,True
+eggs,3117.7489,EXACT,exact_description,"Egg, whole, raw, fresh",1.555,1.43,-0.0804,0.105,0.0951,0.012,0.0072,0.125,0.1256,False,False,False,False,False
+tuna,3078.0,CLOSE_FORM,exact_description,"Fish, tuna, yellowfin, fresh, cooked, dry heat",1.3,1.3,0.0,0.006,0.0059,0.0,0.0,0.29,0.2915,False,False,False,False,False
+chard,2735.7259,EXACT,exact_description,"Chard, swiss, raw",0.19,0.19,0.0,0.002,0.002,0.037,0.0374,0.018,0.018,False,False,False,False,False
+nuts,2478.0,SUBSTITUTE,exact_description,"Nuts, almonds",6.07,5.79,-0.0461,0.54,0.4993,0.21,0.2155,0.2,0.2115,False,False,False,False,False
+corn,2351.587,CLOSE_FORM,exact_description,"Corn, sweet, yellow, raw",0.96,0.86,-0.1042,0.015,0.0135,0.21,0.187,0.034,0.0327,False,False,False,False,False
+hash browns,2240.0,EXACT,exact_description,"Potatoes, hash brown, home-prepared",3.26,2.65,-0.1871,0.22,0.1252,0.32,0.3511,0.026,0.03,False,True,False,False,True
+fried rice,2209.0,CLOSE_FORM,exact_description,"Restaurant, Chinese, fried rice, without meat",1.577,1.74,0.1034,0.022,0.0296,0.299,0.3279,0.047,0.0405,False,False,False,False,False
+millet,2077.6374,CLOSE_FORM,exact_description,"Millet, cooked",1.19,1.19,0.0,0.01,0.01,0.237,0.2367,0.035,0.0351,False,False,False,False,False
+salsa,2072.0,EXACT,exact_description,"Sauce, salsa, ready-to-serve",0.29,0.29,0.0,0.002,0.0017,0.066,0.0664,0.015,0.0152,False,False,False,False,False
+bread,2032.0,SUBSTITUTE,exact_description,"Bread, wheat",2.654,2.67,0.006,0.042,0.0324,0.423,0.4868,0.135,0.1072,False,False,False,False,False
+cheese,2027.0793,SUBSTITUTE,exact_description,"Cheese, cheddar",4.02,4.04,0.005,0.33,0.3331,0.013,0.0309,0.25,0.2287,False,False,False,False,False
+mustard greens,1990.0261,EXACT,exact_description,"Mustard greens, raw",0.27,0.27,0.0,0.004,0.0042,0.047,0.0467,0.029,0.0286,False,False,False,False,False
+couscous,1921.0,EXACT,exact_description,"Couscous, cooked",1.12,1.12,0.0,0.002,0.0016,0.23,0.2322,0.038,0.0379,False,False,False,False,False
+bagels,1905.8,CLOSE_FORM,exact_description,"Bagels, wheat",2.5,2.5,-0.0,0.015,0.0153,0.49,0.4889,0.101,0.102,False,False,False,False,False
+noodles,1827.0,CLOSE_FORM,exact_description,"Noodles, egg, enriched, cooked",1.38,1.38,0.0,0.021,0.0207,0.25,0.2516,0.045,0.0454,False,False,False,False,False
+shrimp,1818.0,EXACT,renamed_same_record,"Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)",0.99,1.19,0.202,0.003,0.017,0.002,0.0152,0.24,0.2278,False,False,False,False,False
+vinegar,1753.8979,CLOSE_FORM,exact_description,"Vinegar, distilled",0.0,0.18,,0.0,0.0,0.0,0.0004,0.0,0.0,False,False,False,False,False
+wild rice,1577.0,EXACT,exact_description,"Wild rice, cooked",1.19,1.01,-0.1513,0.004,0.0034,0.25,0.2134,0.05,0.0399,False,False,False,False,False
+milk,1545.0763,CLOSE_FORM,exact_description,"Milk, whole, 3.25% milkfat, with added vitamin D",0.51,0.61,0.1961,0.019,0.0325,0.05,0.048,0.035,0.0315,False,False,False,False,False
+mandarin oranges,1530.0,EXACT,exact_description,"Tangerines, (mandarin oranges), raw",0.53,0.53,0.0,0.003,0.0031,0.13,0.1334,0.008,0.0081,False,False,False,False,False
+cottage cheese,1517.0,CLOSE_FORM,exact_description,"Cheese, cottage, lowfat, 1% milkfat",0.98,0.72,-0.2653,0.043,0.0102,0.034,0.0272,0.11,0.1239,False,True,False,False,True
+greek yogurt,1442.9225,CLOSE_FORM,exact_description,"Yogurt, Greek, plain, lowfat",0.59,0.73,0.2373,0.004,0.0192,0.036,0.0394,0.1,0.0995,False,False,False,False,False
+chickpeas,1345.0914,EXACT,exact_description,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",1.64,1.64,-0.0,0.026,0.0259,0.27,0.2742,0.09,0.0886,False,False,False,False,False
+pasta,1329.5415,EXACT,exact_description,"Pasta, cooked, enriched, without added salt",1.316,1.58,0.2006,0.011,0.0093,0.248,0.3086,0.051,0.058,False,False,False,False,False
+bean(seed),1302.0,SUBSTITUTE,exact_description,"Beans, black, mature seeds, cooked, boiled, without salt",1.4,1.32,-0.0571,0.006,0.0054,0.24,0.2371,0.09,0.0886,False,False,False,False,False
+turkey bacon,1289.0,CLOSE_FORM,exact_description,"Bacon, turkey, microwaved",3.797,3.68,-0.0308,0.281,0.2587,0.031,0.0424,0.291,0.295,False,False,False,False,False
+tatsoi,1216.8091,SUBSTITUTE,exact_description,"Cabbage, chinese (pak-choi), raw",0.22,0.13,-0.4091,0.003,0.002,0.039,0.0218,0.022,0.015,True,False,False,False,True
+turnips,1216.5166,EXACT,exact_description,"Turnips, raw",0.217,0.28,0.2903,0.001,0.001,0.051,0.0643,0.007,0.009,False,False,False,False,False
+garlic,1200.0791,EXACT,exact_description,"Garlic, raw",1.49,1.49,0.0,0.005,0.005,0.33,0.3306,0.064,0.0636,False,False,False,False,False
+country rice,1192.4736,SUBSTITUTE,exact_description,"Rice, white, long-grain, regular, enriched, cooked",1.5204,1.3,-0.145,0.068,0.0028,0.316,0.2817,0.0386,0.0269,False,True,False,False,True
+chayote squash,1161.0,EXACT,exact_description,"Chayote, fruit, raw",0.24,0.19,-0.2083,0.005,0.0013,0.051,0.0451,0.006,0.0082,False,False,False,False,False
+tuna salad,1140.0,EXACT,exact_description,"Fish, tuna salad",1.87,1.87,0.0,0.092,0.0926,0.092,0.0941,0.162,0.1604,False,False,False,False,False
+parmesan cheese,1121.9817,CLOSE_FORM,exact_description,"Cheese, parmesan, hard",4.307,3.92,-0.0899,0.286,0.2583,0.042,0.0322,0.384,0.3575,False,False,False,False,False
+ground turkey,1113.3028,EXACT,unmatched_no_sr28_equivalent,"Turkey, Ground, raw",2.58,,,0.17,,0.0,,0.25,,False,False,False,False,False
+radishes,1094.6782,EXACT,exact_description,"Radishes, raw",0.16,0.16,0.0,0.001,0.001,0.034,0.034,0.007,0.0068,False,False,False,False,False
+caesar dressing,1073.1691,EXACT,exact_description,"Salad dressing, caesar dressing, regular",0.441,5.42,11.2902,0.021,0.5785,0.043,0.033,0.032,0.0217,True,True,False,False,True
+yogurt,1047.0,CLOSE_FORM,proxy_nearest_sr28,"Yogurt, plain, nonfat",0.589,0.56,-0.0492,0.004,0.0018,0.036,0.0768,0.1,0.0573,False,False,True,True,True
+pepper,1045.6708,CLOSE_FORM,proxy_nearest_sr28,"Peppers, bell, green, raw",0.4,0.2,-0.5,0.002,0.0017,0.093,0.0464,0.02,0.0086,True,False,True,False,True
+blueberries,1022.3697,EXACT,exact_description,"Blueberries, raw",0.572,0.57,-0.0035,0.003,0.0033,0.144,0.1449,0.007,0.0074,False,False,False,False,False
+shallots,1013.3324,EXACT,exact_description,"Shallots, raw",0.2,0.72,2.6,0.002,0.001,0.033,0.168,0.015,0.025,True,False,True,False,True
+raspberries,1000.6294,EXACT,exact_description,"Raspberries, raw",0.53,0.52,-0.0189,0.007,0.0065,0.12,0.1194,0.012,0.012,False,False,False,False,False
+cabbage,997.3156,EXACT,exact_description,"Cabbage, raw",0.21,0.25,0.1905,0.005,0.001,0.032,0.058,0.013,0.0128,False,False,True,False,True
+chilaquiles,916.0,NO_MATCH,no_fdc_match,,1.95,,,0.12,,0.12,,0.089,,False,False,False,False,False
+waffles,910.9375,CLOSE_FORM,exact_description,"Waffles, plain, frozen, ready-to-heat",2.903,2.85,-0.0183,0.143,0.097,0.327,0.4298,0.079,0.0647,False,True,True,False,True
+lentils,839.4782,EXACT,exact_description,"Lentils, mature seeds, cooked, boiled, without salt",1.14,1.16,0.0175,0.004,0.0038,0.2,0.2013,0.09,0.0902,False,False,False,False,False
+lemon juice,823.6418,EXACT,exact_description,"Lemon juice, raw",0.17,0.22,0.2941,0.0,0.0024,0.056,0.069,0.004,0.0035,False,False,False,False,False
+brownies,809.0,EXACT,exact_description,"Cookies, brownies, commercially prepared",4.661,4.05,-0.1311,0.288,0.163,0.498,0.639,0.062,0.048,False,True,False,False,True
+potato chips,801.0,CLOSE_FORM,exact_description,"Snacks, potato chips, lightly salted",5.36,5.6,0.0448,0.35,0.3539,0.53,0.5354,0.07,0.0672,False,False,False,False,False
+grapefruit juice,717.0,EXACT,exact_description,"Grapefruit juice, white, raw",0.389,0.39,0.0026,0.001,0.001,0.091,0.092,0.005,0.005,False,False,False,False,False
+salt,696.7306,EXACT,exact_description,"Salt, table",0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False,False
+artichokes,678.0004,EXACT,exact_description,"Artichokes, (globe or french), raw",0.47,0.47,-0.0,0.002,0.0015,0.11,0.1051,0.033,0.0327,False,False,False,False,False
+rice noodles,666.6024,EXACT,exact_description,"Rice noodles, cooked",1.09,1.08,-0.0092,0.002,0.002,0.25,0.2401,0.009,0.0179,False,False,False,False,False
+blackberries,610.8387,EXACT,exact_description,"Blackberries, raw",0.43,0.43,0.0,0.005,0.0049,0.092,0.0961,0.014,0.0139,False,False,False,False,False
+tempeh,606.0,EXACT,exact_description,Tempeh,1.929,1.92,-0.0047,0.109,0.108,0.093,0.0764,0.188,0.2029,False,False,False,False,False
+vinaigrette,599.0089,SUBSTITUTE,exact_description,"Salad dressing, italian dressing, commercial, regular",4.655,2.4,-0.4844,0.518,0.2112,0.026,0.1212,0.0,0.0041,True,True,True,False,True
+white beans,594.9103,EXACT,exact_description,"Beans, white, mature seeds, cooked, boiled, without salt",1.39,1.39,0.0,0.004,0.0035,0.251,0.2509,0.097,0.0973,False,False,False,False,False
+bulgur,586.4828,CLOSE_FORM,exact_description,"Bulgur, dry",3.42,3.42,-0.0,0.013,0.0133,0.76,0.7587,0.12,0.1229,False,False,False,False,False
+chia seeds,525.0012,EXACT,proxy_nearest_sr28,"Chia seeds, dry, raw",4.86,4.86,0.0,0.31,0.3074,0.42,0.4212,0.17,0.1654,False,False,False,False,False
+kimchi,522.0,EXACT,exact_description,"Cabbage, kimchi",0.3,0.15,-0.5,0.001,0.005,0.057,0.024,0.016,0.011,True,False,True,False,True
+biscuits,476.0,SUBSTITUTE,exact_description,"KFC, biscuit",3.525,3.58,0.0156,0.162,0.1705,0.447,0.4355,0.07,0.075,False,False,False,False,False
+parsley,472.8051,EXACT,exact_description,"Parsley, fresh",0.371,0.36,-0.0296,0.008,0.0079,0.064,0.0633,0.029,0.0297,False,False,False,False,False
+chicken salad,432.0,NO_MATCH,no_fdc_match,,2.27,,,0.16,,0.029,,0.17,,False,False,False,False,False
+sugar,412.6253,EXACT,exact_description,"Sugars, granulated",3.88,3.87,-0.0026,0.0,0.0,1.0,0.9998,0.0,0.0,False,False,False,False,False
+greek salad,395.0,SUBSTITUTE,exact_description,"Lettuce, cos or romaine, raw",1.13,0.17,-0.8496,0.094,0.003,0.047,0.0329,0.032,0.0123,True,True,False,False,True
+pilaf,394.0,SUBSTITUTE,exact_description,"Rice and vermicelli mix, rice pilaf flavor, prepared with 80% margarine",1.592,1.48,-0.0704,0.049,0.037,0.256,0.2567,0.025,0.0294,False,False,False,False,False
+granola,392.0968,EXACT,exact_description,"Cereals ready-to-eat, granola, homemade",4.693,4.89,0.042,0.204,0.2431,0.647,0.5388,0.1,0.1367,False,False,False,True,True
+black beans,390.8703,EXACT,exact_description,"Beans, black, mature seeds, cooked, boiled, without salt",1.32,1.32,0.0,0.005,0.0054,0.237,0.2371,0.089,0.0886,False,False,False,False,False
+cream cheese,381.2,EXACT,exact_description,"Cheese, cream",3.5,3.5,0.0,0.34,0.3444,0.055,0.0552,0.062,0.0615,False,False,False,False,False
+celery,379.555,EXACT,exact_description,"Celery, raw",0.16,0.16,0.0,0.002,0.0017,0.034,0.0297,0.007,0.0069,False,False,False,False,False
+frozen yogurt,379.0,CLOSE_FORM,exact_description,"Frozen yogurts, flavors other than chocolate",1.633,1.27,-0.2223,0.059,0.036,0.245,0.216,0.041,0.03,False,True,False,False,True
+spinach (cooked),360.1326,EXACT,exact_description,"Spinach, cooked, boiled, drained, without salt",0.23,0.23,0.0,0.0,0.0026,0.04,0.0375,0.03,0.0297,False,False,False,False,False
+parsnips,354.0,EXACT,exact_description,"Parsnips, raw",0.75,0.75,0.0,0.003,0.003,0.18,0.1799,0.012,0.012,False,False,False,False,False
+roast chicken,345.0,EXACT,exact_description,"Chicken, roasting, meat and skin, cooked, roasted",2.237,2.23,-0.0031,0.13,0.1339,0.0,0.0,0.235,0.2397,False,False,False,False,False
+feta cheese,344.0851,EXACT,exact_description,"Cheese, feta",2.641,2.64,-0.0004,0.211,0.2128,0.042,0.0409,0.138,0.1421,False,False,False,False,False
+tomatillo,340.7947,EXACT,exact_description,"Tomatillos, raw",0.32,0.32,0.0,0.01,0.0102,0.06,0.0584,0.01,0.0096,False,False,False,False,False
+figs,313.0773,CLOSE_FORM,exact_description,"Figs, dried, uncooked",2.75,2.49,-0.0945,0.0,0.0093,0.65,0.6387,0.025,0.033,False,False,False,False,False
+garden salad,311.0,SUBSTITUTE,exact_description,"Lettuce, green leaf, raw",0.646,0.15,-0.7678,0.034,0.0015,0.032,0.0287,0.061,0.0136,True,True,False,True,True
+fruit salad,310.0,CLOSE_FORM,exact_description,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, juice pack, solids and liquids",0.59,0.5,-0.1525,0.003,0.0003,0.15,0.1305,0.008,0.0051,False,False,False,False,False
+lime,294.2559,EXACT,exact_description,"Limes, raw",0.3,0.3,0.0,0.002,0.002,0.105,0.1054,0.007,0.007,False,False,False,False,False
+sandwiches,286.0,NO_MATCH,no_fdc_match,,2.329,,,0.13,,0.179,,0.11,,False,False,False,False,False
+walnuts,276.6499,EXACT,exact_description,"Nuts, walnuts, english",6.533,6.54,0.0011,0.642,0.6521,0.139,0.1371,0.151,0.1523,False,False,False,False,False
+soy sauce,268.7058,EXACT,exact_description,Soy sauce made from soy and wheat (shoyu),0.53,0.53,0.0,0.006,0.0057,0.049,0.0493,0.081,0.0814,False,False,False,False,False
+cream,263.4789,CLOSE_FORM,exact_description,"Cream, fluid, heavy whipping",3.363,3.4,0.011,0.366,0.3608,0.027,0.0274,0.028,0.0284,False,False,False,False,False
+cookies,259.0,SUBSTITUTE,proxy_nearest_sr28,"Cookies, oatmeal, with raisins",4.92,4.5,-0.0854,0.25,0.181,0.65,0.687,0.051,0.062,False,False,False,False,False
+mayonnaise,256.1425,EXACT,renamed_same_record,"Mayonnaise, Regular",6.8,6.8,-0.0,0.75,0.7485,0.006,0.0057,0.01,0.0096,False,False,False,False,False
+jalapenos,251.1019,EXACT,exact_description,"Peppers, jalapeno, raw",0.29,0.29,0.0,0.004,0.0037,0.065,0.065,0.009,0.0091,False,False,False,False,False
+banana with peel,248.0,CLOSE_FORM,exact_description,"Bananas, raw",0.556,0.89,0.6007,0.002,0.0033,0.144,0.2284,0.007,0.0109,True,False,True,False,True
+vegetable oil,244.9206,EXACT,renamed_same_record,"Oil, vegetable, soybean, refined",8.864,8.84,-0.0027,1.0,1.0,0.0,0.0,0.0,0.0,False,False,False,False,False
+pasta salad,228.0,NO_MATCH,no_fdc_match,,2.015,,,0.119,,0.173,,0.059,,False,False,False,False,False
+ketchup,212.6649,EXACT,exact_description,Catsup,1.12,1.01,-0.0982,0.002,0.001,0.26,0.274,0.013,0.0104,False,False,False,False,False
+sour cream,199.246,EXACT,exact_description,"Cream, sour, cultured",1.98,1.98,0.0,0.19,0.1935,0.046,0.0463,0.024,0.0244,False,False,False,False,False
+mustard,197.8182,EXACT,exact_description,"Mustard, prepared, yellow",0.613,0.6,-0.0212,0.033,0.0334,0.06,0.0583,0.037,0.0374,False,False,False,False,False
+buttermilk,195.9365,EXACT,proxy_nearest_sr28,"Buttermilk, low fat",0.402,0.4,-0.005,0.009,0.0088,0.048,0.0479,0.033,0.0331,False,False,False,False,False
+cod,192.0,EXACT,exact_description,"Fish, cod, Atlantic, raw",0.847,0.82,-0.0319,0.005,0.0067,0.0,0.0,0.189,0.1781,False,False,False,False,False
+cilantro,190.6542,EXACT,exact_description,"Coriander (cilantro) leaves, raw",0.228,0.23,0.0088,0.005,0.0052,0.037,0.0367,0.022,0.0213,False,False,False,False,False
+mangos,190.4713,EXACT,exact_description,"Mangos, raw",0.606,0.6,-0.0099,0.004,0.0038,0.15,0.1498,0.008,0.0082,False,False,False,False,False
+succotash,168.0,EXACT,exact_description,"Succotash, (corn and limas), raw",0.99,0.99,0.0,0.01,0.0102,0.2,0.1959,0.05,0.0503,False,False,False,False,False
+goat cheese,158.7959,CLOSE_FORM,exact_description,"Cheese, goat, soft type",2.64,2.64,0.0,0.21,0.2108,0.0,0.0,0.19,0.1852,False,False,False,False,False
+pepperoni,156.0,EXACT,exact_description,"Pepperoni, beef and pork, sliced",4.936,5.04,0.0211,0.438,0.4628,0.0,0.0118,0.231,0.1925,False,False,False,False,False
+cranberries,146.6106,EXACT,exact_description,"Cranberries, raw",0.46,0.46,0.0,0.001,0.0013,0.12,0.1197,0.005,0.0046,False,False,False,False,False
+chili,140.9734,SUBSTITUTE,exact_description,"Chili with beans, canned",0.4,1.03,1.575,0.004,0.0376,0.089,0.1324,0.018,0.0612,True,True,True,True,True
+snow peas,140.8469,EXACT,exact_description,"Peas, edible-podded, raw",0.81,0.42,-0.4815,0.004,0.002,0.14,0.0755,0.05,0.028,True,False,True,True,True
+jicama,112.8642,EXACT,exact_description,"Yambean (jicama), raw",0.38,0.38,0.0,0.001,0.0009,0.09,0.0882,0.007,0.0072,False,False,False,False,False
+green onions,98.2277,EXACT,proxy_nearest_sr28,"Green onion, (scallion), bulb and greens, root removed, raw",0.32,0.32,0.0,0.002,0.0019,0.07,0.0734,0.018,0.0183,False,False,False,False,False
+hominy,98.0437,EXACT,exact_description,"Hominy, canned, white",0.721,0.72,-0.0014,0.009,0.0088,0.143,0.1426,0.015,0.0148,False,False,False,False,False
+flour,97.9683,EXACT,exact_description,"Wheat flour, white, all-purpose, enriched, bleached",3.641,3.64,-0.0003,0.01,0.0098,0.76,0.7631,0.102,0.1033,False,False,False,False,False
+plate only,87.0,NO_MATCH,no_fdc_match,,0.0,,,0.0,,0.0,,0.0,,False,False,False,False,False
+sun dried tomatoes,86.4384,EXACT,exact_description,"Tomatoes, sun-dried",2.58,2.58,0.0,0.03,0.0297,0.56,0.5576,0.14,0.1411,False,False,False,False,False
+pumpkin seeds,84.7021,EXACT,proxy_nearest_sr28,"Seeds, pumpkin seeds (pepitas), raw",4.46,5.59,0.2534,0.19,0.4905,0.54,0.1071,0.19,0.3023,False,True,True,True,True
+nopales,84.6481,EXACT,exact_description,"Nopales, raw",0.16,0.16,0.0,0.001,0.0009,0.033,0.0333,0.014,0.0132,False,False,False,False,False
+thyme,84.5484,EXACT,exact_description,"Thyme, fresh",1.01,1.01,0.0,0.017,0.0168,0.24,0.2445,0.06,0.0556,False,False,False,False,False
+toast,84.0,CLOSE_FORM,exact_description,"Bread, wheat, toasted",3.131,3.13,-0.0003,0.042,0.0427,0.555,0.5577,0.13,0.1296,False,False,False,False,False
+wheat bread,82.0,EXACT,exact_description,"Bread, wheat",2.468,2.67,0.0818,0.033,0.0324,0.421,0.4868,0.13,0.1072,False,False,False,False,False
+blue cheese,70.366,EXACT,exact_description,"Cheese, blue",3.53,3.53,0.0,0.29,0.2874,0.023,0.0234,0.21,0.214,False,False,False,False,False
+orange with peel,67.0,EXACT,exact_description,"Oranges, raw, with peel",0.294,0.63,1.1429,0.001,0.003,0.075,0.155,0.006,0.013,True,False,True,False,True
+pecans,64.1775,EXACT,exact_description,"Nuts, pecans",6.9,6.91,0.0014,0.72,0.7197,0.14,0.1386,0.09,0.0917,False,False,False,False,False
+pesto,62.3529,EXACT,exact_description,"Sauce, pesto, ready-to-serve, refrigerated",5.62,4.18,-0.2562,0.549,0.376,0.08,0.1009,0.121,0.0983,False,True,False,False,True
+chive,57.5922,EXACT,exact_description,"Chives, raw",0.3,0.3,0.0,0.007,0.0073,0.044,0.0435,0.033,0.0327,False,False,False,False,False
+baby carrots,57.0,EXACT,exact_description,"Carrots, baby, raw",0.41,0.35,-0.1463,0.002,0.0013,0.1,0.0824,0.009,0.0064,False,False,False,False,False
+mozzarella cheese,54.0,EXACT,exact_description,"Cheese, mozzarella, whole milk",2.776,3.0,0.0807,0.171,0.2235,0.032,0.0219,0.28,0.2217,False,True,False,False,True
+rosemary,51.2442,EXACT,exact_description,"Rosemary, fresh",1.31,1.31,0.0,0.057,0.0586,0.2,0.207,0.029,0.0331,False,False,False,False,False
+basil,49.9656,EXACT,exact_description,"Basil, fresh",0.24,0.23,-0.0417,0.0,0.0064,0.02,0.0265,0.04,0.0315,False,False,False,False,False
+butter,46.6998,EXACT,exact_description,"Butter, salted",7.17,7.17,0.0,0.81,0.8111,0.001,0.0006,0.008,0.0085,False,False,False,False,False
+beets,43.357,EXACT,exact_description,"Beets, raw",0.44,0.43,-0.0227,0.002,0.0017,0.1,0.0956,0.017,0.0161,False,False,False,False,False
+ginger,41.6862,EXACT,exact_description,"Ginger root, raw",0.8,0.8,0.0,0.008,0.0075,0.18,0.1777,0.018,0.0182,False,False,False,False,False
+syrup,38.0625,SUBSTITUTE,exact_description,"Syrups, table blends, pancake",2.6,2.34,-0.1,0.001,0.0,0.67,0.6147,0.0,0.0,False,False,False,False,False
+wine,36.5113,EXACT,exact_description,"Alcoholic beverage, wine, table, all",0.85,0.83,-0.0235,0.0,0.0,0.026,0.0272,0.001,0.0007,False,False,False,False,False
+celery root,34.1577,SUBSTITUTE,exact_description,"Celeriac, raw",0.42,0.42,-0.0,0.003,0.003,0.092,0.092,0.015,0.015,False,False,False,False,False
+croutons,32.336,EXACT,exact_description,"Croutons, plain",4.081,4.07,-0.0027,0.067,0.066,0.723,0.735,0.12,0.119,False,False,False,False,False
+raisins,26.555,CLOSE_FORM,exact_description,"Raisins, seeded",2.99,2.96,-0.01,0.005,0.0054,0.79,0.7847,0.031,0.0252,False,False,False,False,False
+orange juice,21.6893,EXACT,renamed_same_record,"Orange juice, raw (Includes foods for USDA's Food Distribution Program)",0.47,0.45,-0.0426,0.001,0.002,0.11,0.104,0.007,0.007,False,False,False,False,False
+cereal,15.0,SUBSTITUTE,exact_description,"Cereals ready-to-eat, UNCLE SAM CEREAL",3.76,3.46,-0.0798,0.067,0.116,0.73,0.6578,0.12,0.1598,False,True,False,True,True
+oregano,14.5937,CLOSE_FORM,exact_description,"Spices, oregano, dried",2.7,2.65,-0.0185,0.04,0.0428,0.69,0.6892,0.09,0.09,False,False,False,False,False
+ice cream cones,12.0,EXACT,exact_description,"Ice cream cones, cake or wafer-type",4.189,4.17,-0.0045,0.071,0.069,0.79,0.79,0.079,0.081,False,False,False,False,False
+white wine,11.6749,EXACT,exact_description,"Alcoholic beverage, wine, table, white",0.82,0.82,0.0,0.0,0.0,0.026,0.026,0.001,0.0007,False,False,False,False,False
+tortilla chips,11.1741,EXACT,exact_description,"Tortilla chips, yellow, plain, salted",4.642,4.97,0.0707,0.153,0.2233,0.737,0.6738,0.086,0.0662,False,True,False,False,True
+brown sugar,10.0,EXACT,exact_description,"Sugars, brown",3.8,3.8,0.0,0.0,0.0,0.98,0.9809,0.001,0.0012,False,False,False,False,False
+pickles,9.5077,CLOSE_FORM,exact_description,"Pickles, cucumber, sour",0.11,0.11,0.0,0.002,0.002,0.023,0.0226,0.003,0.0033,False,False,False,False,False
+sunflower seeds,8.2811,EXACT,proxy_nearest_sr28,"Seeds, sunflower seed, kernel, raw",5.46,5.84,0.0696,0.5,0.5146,0.15,0.2,0.19,0.2078,False,False,True,False,True

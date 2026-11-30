@@ -1,0 +1,37 @@
+run,target,feature_set,n,n_features,RMSE,MAE,R2,target_sd
+main,AMDR,Presence,4643,181,8.975578,7.042775,0.59386,14.083971
+main,AMDR,Macros,4643,4,1.406283,0.773562,0.990028,14.083971
+main,AMDR,Combined,4643,185,1.717574,1.002962,0.985122,14.083971
+main,Food Compass,Presence,4643,181,12.620994,9.832554,0.757879,25.649782
+main,Food Compass,Macros,4643,4,8.946781,5.16061,0.878331,25.649782
+main,Food Compass,Combined,4643,185,5.059088,2.762593,0.961086,25.649782
+main,Nutri-Score (−points),Presence,4643,181,3.457514,2.350167,0.735326,6.720736
+main,Nutri-Score (−points),Macros,4643,4,2.399462,1.301244,0.872522,6.720736
+main,Nutri-Score (−points),Combined,4643,185,1.512596,0.876501,0.949318,6.720736
+main,NRF9.3,Presence,4643,181,38.928014,27.021942,0.704361,71.600596
+main,NRF9.3,Macros,4643,4,21.419031,11.768392,0.910504,71.600596
+main,NRF9.3,Combined,4643,185,14.699796,7.863226,0.957829,71.600596
+noSUB_A_drop_dishes,AMDR,Presence,2477,109,8.018978,5.64076,0.666498,13.885901
+noSUB_A_drop_dishes,AMDR,Macros,2477,4,1.678664,0.799637,0.985379,13.885901
+noSUB_A_drop_dishes,AMDR,Combined,2477,113,1.997047,0.979406,0.979309,13.885901
+noSUB_A_drop_dishes,Food Compass,Presence,2477,109,11.66434,8.682586,0.822746,27.70597
+noSUB_A_drop_dishes,Food Compass,Macros,2477,4,8.787548,3.986524,0.899368,27.70597
+noSUB_A_drop_dishes,Food Compass,Combined,2477,113,5.659351,2.357118,0.958269,27.70597
+noSUB_A_drop_dishes,Nutri-Score (−points),Presence,2477,109,3.363139,2.081222,0.811716,7.752007
+noSUB_A_drop_dishes,Nutri-Score (−points),Macros,2477,4,2.398121,1.092596,0.904287,7.752007
+noSUB_A_drop_dishes,Nutri-Score (−points),Combined,2477,113,1.457088,0.702745,0.964629,7.752007
+noSUB_A_drop_dishes,NRF9.3,Presence,2477,109,33.256913,22.59891,0.825292,79.573813
+noSUB_A_drop_dishes,NRF9.3,Macros,2477,4,21.843108,10.393071,0.924615,79.573813
+noSUB_A_drop_dishes,NRF9.3,Combined,2477,113,14.957451,6.44382,0.964666,79.573813
+excl_fish_dishes,AMDR,Presence,4420,173,8.98056,7.032219,0.603917,14.270104
+excl_fish_dishes,AMDR,Macros,4420,4,1.434174,0.79959,0.989898,14.270104
+excl_fish_dishes,AMDR,Combined,4420,177,1.706079,0.995074,0.985706,14.270104
+excl_fish_dishes,Food Compass,Presence,4420,173,12.505707,9.792411,0.768239,25.977562
+excl_fish_dishes,Food Compass,Macros,4420,4,9.104191,5.190973,0.87717,25.977562
+excl_fish_dishes,Food Compass,Combined,4420,177,5.062783,2.736819,0.962011,25.977562
+excl_fish_dishes,Nutri-Score (−points),Presence,4420,173,3.454235,2.358025,0.74615,6.855964
+excl_fish_dishes,Nutri-Score (−points),Macros,4420,4,2.452232,1.299572,0.872066,6.855964
+excl_fish_dishes,Nutri-Score (−points),Combined,4420,177,1.493135,0.862557,0.952556,6.855964
+excl_fish_dishes,NRF9.3,Presence,4420,173,39.299189,27.380308,0.711241,73.136786
+excl_fish_dishes,NRF9.3,Macros,4420,4,21.725332,12.007233,0.91176,73.136786
+excl_fish_dishes,NRF9.3,Combined,4420,177,15.122173,8.027045,0.957238,73.136786

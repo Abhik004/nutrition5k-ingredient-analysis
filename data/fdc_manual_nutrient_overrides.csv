@@ -1,0 +1,4 @@
+key,source,source_description,kcal,protein_g,fat_g,carb_g,sugars_g,fiber_g,satfat_g,sodium_mg,calcium_mg,iron_mg,magnesium_mg,potassium_mg,vitA_rae_ug,vitC_mg,vitE_mg
+roasted potatoes,"USDA FoodData Central Survey Foods / FNDDS 2021-2023, FDC 2709406","Potato, roasted, from fresh, peel eaten, made with oil",131.0,2.37,4.87,20.07,1.12,2.1,0.666,156.0,14.0,1.03,27.0,508.0,1.0,9.1,0.94
+bulgur,"SR28 NDB 20012 (FDC 170688) - missing from sr28_nutrients subset; typed from SR Legacy, VERIFY","Bulgur, dry",342.0,12.29,1.33,75.87,0.41,12.5,0.232,17.0,31.0,2.46,164.0,410.0,0.0,0.0,0.06
+figs,"SR28 NDB 9094 (FDC 174665) - missing from sr28_nutrients subset; typed from SR Legacy, VERIFY","Figs, dried, uncooked",249.0,3.3,0.93,63.87,47.92,9.8,0.147,10.0,162.0,2.03,68.0,680.0,0.0,1.2,0.35
