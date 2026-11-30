@@ -1,6 +1,6 @@
 # Nutrition5k Ingredient Analysis
 
-This repository contains the revised analysis notebook, its six input CSV files, exported analysis results, available figures, and the LaTeX manuscript source.
+This repository contains the analysis notebook, its six input CSV files, exported analysis results, available figures, and the LaTeX manuscript source.
 
 ## Repository contents
 
