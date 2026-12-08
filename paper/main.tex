@@ -1,5 +1,3 @@
-% Compile with pdfLaTeX (Overleaf default).
-% Keep all PNG files in figs/.
 
 \documentclass[conference]{IEEEtran}
 
@@ -50,7 +48,7 @@ Jharkhand, India\\
 
 % ============================================================
 \begin{abstract}
-Automatic food analysis systems increasingly predict nutrition-related quantities from images, but it is unclear whether knowing \emph{which ingredients} a dish contains adds information beyond its measured macronutrient content. We study this question on the Nutrition5k cafeteria dataset (4,768 dishes, 27,225 ingredient records). We construct a rule-based macronutrient-balance target from the Acceptable Macronutrient Distribution Ranges (AMDR) and, for comparison, three published-style dish scores (Food Compass, Nutri-Score points, and NRF9.3) computed from ingredient mappings to USDA FNDDS and FoodData Central/SR28 records. Three feature sets (ingredient presence, macronutrients, and both) are compared with XGBoost in nested cross-validation grouped by \emph{inferred plate}, because Nutrition5k scans the same plate repeatedly as ingredients are added and dish identifiers alone therefore leak information. Combined features reduce held-out error relative to macronutrients alone for Food Compass, Nutri-Score and NRF9.3 (relative MSE reductions of 53--68\%, Holm-adjusted $p<0.001$), but not for AMDR, which is a deterministic function of macronutrients. However, a permutation null in which the ingredient-to-score mapping is shuffled shows that ingredient presence predicts the shuffled Food Compass target as well as the real one ($R^2=0.65$ vs.\ $0.64$), and the Combined-minus-Macros gain does not attenuate under shuffling. We therefore conclude that the accuracy of ingredient-based models on mapping-derived scores largely reflects how the target is constructed rather than health-relevant information in ingredient identity. Under a macro-preserving permutation, in which scores are shuffled only among ingredients with similar energy, fat and protein or within a food group, the real Combined-minus-Macros gain does not exceed the null distribution (ridge and XGBoost). Restricting to the 2,477 dishes with no substitute-mapped ingredient shifts mean AMDR by $-3.6$ points although per-dish AMDR is unchanged, showing that the shift is a sample-composition effect. We also document an audit of 209 ingredient mappings, 11 of which were corrected.
+Automatic food analysis systems increasingly predict nutrition-related quantities from images, but it is unclear whether knowing \emph{which ingredients} a dish contains adds information beyond its measured macronutrient content. We study this question on the Nutrition5k cafeteria dataset (4,768 dishes, 27,225 ingredient records). We construct a rule-based macronutrient-balance target from the Acceptable Macronutrient Distribution Ranges (AMDR) and, for comparison, three published-style dish scores (Food Compass, Nutri-Score points, and NRF9.3) computed from ingredient mappings to USDA FNDDS and FoodData Central/SR28 records. Three feature sets (ingredient presence, macronutrients, and both) are compared with XGBoost in nested cross-validation grouped by \emph{inferred plate}, because Nutrition5k scans the same plate repeatedly as ingredients are added and dish identifiers alone therefore leak information. Combined features reduce held-out error relative to macronutrients alone for Food Compass, Nutri-Score and NRF9.3 (relative MSE reductions of 53--68\%, Holm-adjusted $p<0.001$), but not for AMDR, which is a deterministic function of macronutrients. Independently of this prediction task, AMDR shows essentially no agreement with Food Compass (Spearman $\rho=-0.018$) and fails a pre-specified known-groups validation check, ranking energy-dense processed dishes slightly \emph{above} plant-forward dishes (AUC $=0.434$), indicating that macronutrient balance and nutrient-profile healthiness are distinct constructs. These predictive improvements do not, however, establish that ingredient identity contributes information beyond macronutrients. The decisive macro-preserving permutation test, run for the Food Compass target only, shows that the real Combined-minus-Macros gain does not exceed the null distribution: for ridge regression, the real gain is 0.272 compared with a null mean of 0.408 ($p=0.990$) in the selected energy/fat/protein stratification; for XGBoost, the real gain is 0.083 compared with a null mean of 0.122 ($p=0.995$); the corresponding test was not performed for Nutri-Score or NRF9.3. The global permutation is treated only as a secondary diagnostic because it destroys the relationship between macronutrients and the target. We also audit 209 ingredient mappings, correct 11 mappings, and identify source-data anomalies, including six dishes exceeding at least one clipping threshold.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -64,13 +62,13 @@ Food computing aims to recognise, analyse and recommend food using computational
 
 When a dish is annotated with its ingredient list, an obvious modelling question arises: \emph{does knowing the ingredients help predict a dish-level score beyond what the macronutrient totals already provide?} A positive answer is often assumed, and it is easy to ``confirm'' it: ingredient presence is a rich, high-dimensional representation, and a flexible learner trained on it will fit almost any target that is itself built \emph{from} ingredient-level lookups. Such a result would say more about target construction than about nutrition. Two methodological issues make this easy to miss.
 
-First, \textbf{validation leakage}. In Nutrition5k, a plate is scanned repeatedly while ingredients are added, and each scan receives its own dish identifier, which encodes the scan timestamp. Splitting or grouping by dish identifier is therefore ordinary k-fold validation over highly correlated near-duplicates, which is a well-known source of optimistic error estimates \cite{kaufman2012leakage,roberts2017cv}. Second, \textbf{target circularity}. If the target is a weighted function of per-ingredient values, ingredient-identity features can reconstruct it regardless of whether those values carry health information; a permutation test that shuffles the mapping \cite{ojala2010perm} distinguishes the two explanations.
+First, \textbf{validation leakage}. In Nutrition5k, a plate is scanned repeatedly while ingredients are added, and each scan receives its own dish identifier, which encodes the scan timestamp. Splitting or grouping by dish identifier is therefore ordinary k-fold validation over highly correlated near-duplicates, which is a well-known source of optimistic error estimates \cite{kaufman2012leakage,roberts2017cv}. Second, \textbf{target circularity}. If the target is a weighted function of per-ingredient values, ingredient-identity features can reconstruct it regardless of whether those values carry health information. A permutation test that shuffles the mapping \cite{ojala2010perm} can help distinguish the predictive contribution of ingredient identity from the construction of the target.
 
 This paper makes four contributions.
 \begin{enumerate}
 \item We infer \emph{plate groups} from scan timestamps and nested ingredient sets and use them for all nested cross-validation, replacing dish-identifier grouping.
 \item We compare ingredient-presence, macronutrient and combined features for four dish-level targets (AMDR balance, Food Compass, Nutri-Score points, NRF9.3) using XGBoost as the sole primary learner, with corrected resampled $t$-tests and Holm adjustment.
-\item We run global and macro-preserving mapping-permutation nulls and report the outcome whichever way it falls; the Combined-over-Macros advantage does \emph{not} attenuate under global shuffling and does \emph{not} exceed the macro-preserving null.
+\item We run global and macro-preserving mapping-permutation nulls. The global null is treated only as a secondary diagnostic because it breaks the macronutrient--target relationship. Under the macro-preserving null, the real Combined-over-Macros gain does not exceed the null distribution. This test was run for Food Compass only; it was not run for Nutri-Score or NRF9.3.
 \item We audit 209 ingredient-to-USDA mappings against Nutrition5k's own per-gram values, correct 11 mappings, document source-data anomalies, and run a sensitivity analysis on a fixed subset of 2,477 dishes without substitute-mapped ingredients.
 \end{enumerate}
 
@@ -183,8 +181,11 @@ The saturating penalty (Fig.~\ref{fig:penalty}) bounds the influence of any sing
 SR28 has no added-sugar value, so total sugars is a deviation from the original definition. Missing SR28 nutrient values are treated as zero.
 
 \subsection{Analytic cohort}
+\label{sec:cohort}
 
 A dish enters the cohort if all four scores are defined and at least 90\% of its ingredient mass has both a Food Compass score and an SR28 record. This gives $n=4{,}643$ dishes. After correcting the \texttt{pepper} mapping, six further dishes became eligible; they are held out so that the comparison sample stays fixed. Of the 4,643 dishes, 2,166 (46.7\%) contain at least one substitute-mapped ingredient, leaving a fixed no-SUBSTITUTE cohort of 2,477 dishes whose membership is held constant even after corrections.
+
+\paragraph{Source-data clipping thresholds.} The final dish-level score file contains six unique analytic dishes that exceed at least one of the clipping thresholds used for the ridge macro-preserving null. Four dishes exceed 900~kcal per 100~g, two exceed 100~g fat per 100~g, six exceed 100~g carbohydrate per 100~g, and none exceed 100~g protein per 100~g. These category counts overlap: the total number of unique affected dishes is six, not twelve. A fat, carbohydrate or protein value exceeding 100~g per 100~g of food mass is not merely extreme but physically impossible, since a single macronutrient cannot constitute more than the whole mass of the food; such values are therefore source-data errors rather than genuine high-macronutrient foods. The clipping limits are used only to reduce the influence of these implausible extreme source values in the ridge null analysis and are not evidence that the corresponding foods are physically plausible.
 
 \subsection{Feature sets and models}
 
@@ -200,9 +201,9 @@ compared with a $t_{K-1}$ distribution (two-sided) \cite{nadeau2003}. The 12 tes
 
 \paragraph{Agreement and known groups.} AMDR is compared with each external score by Spearman $\rho$ (bootstrap 95\% CI), Kendall $\tau$ and linearly weighted Cohen's $\kappa$ \cite{cohen1968kappa} between tertiles. In a pre-specified known-groups check, \emph{plant-forward} dishes (fruit and vegetable share $\ge70\%$ of mass, no processed-meat, sweet, savoury-snack or mixed-fast-food ingredient) should outscore \emph{energy-dense processed} dishes (those categories $\ge40\%$ of mass); we report the AUC. Because the groups are defined with Food Compass categories, the Food Compass result is partly circular.
 
-\paragraph{Permutation nulls.} All nulls permute the ingredient$\to$Food Compass mapping, keep the dish composition matrix and masses fixed, rebuild the dish-level target, and evaluate the feature sets on the same permuted target. A first, \emph{global} null reassigns scores among all ingredients that have one. This also destroys the relationship between macronutrients and the target, so Macros $R^2$ collapses and Combined$-$Macros rises mechanically; the global null therefore cannot test whether ingredients add information beyond macronutrients. Our initial criterion (that the gain should drop under global shuffling) was too loosely worded and is replaced by the following.
+\paragraph{Permutation nulls.} All nulls permute the ingredient$\to$Food Compass mapping, keep the dish composition matrix and masses fixed, rebuild the dish-level target, and evaluate the feature sets on the same permuted target. These nulls are run for the Food Compass target only; the analogous macro-preserving test was not performed for Nutri-Score or NRF9.3, and no claim is made about those targets beyond the H1 predictive comparisons. A first, \emph{global} null reassigns scores among all ingredients that have one. This also destroys the relationship between macronutrients and the target, so Macros $R^2$ collapses and Combined$-$Macros rises mechanically; the global null therefore cannot test whether ingredients add information beyond macronutrients. It is reported only as a secondary diagnostic.
 
-The \emph{macro-preserving} null shuffles scores only within strata of ingredients. Strata are either (a) $k$-means clusters of standardised Nutrition5k per-gram energy, fat and protein (12, 24, 48 and 96 requested clusters; 11, 20, 26 and 38 strata after merging those with fewer than three ingredients) or (b) the 12 FNDDS food groups. The decision statistic is $R^2_{\text{Combined}}-R^2_{\text{Macros}}$, with one-sided empirical $p=(1+\#\{\text{null}\ge\text{real}\})/(B+1)$ and $B=200$. Ridge is run on all strata. XGBoost is run on one stratification, the energy/fat/protein setting whose ridge null best retained Macros $R^2$ (96 requested clusters); this choice was made from Macros $R^2$ retention, not from the gain's $p$-value. For XGBoost, \texttt{max\_depth} is tuned once on the real target and then held fixed for the real and permuted targets. All nulls use three repeats of plate-grouped 5-fold CV. In the ridge nulls only, macronutrient inputs are clipped to 900~kcal and 100~g per 100~g, because some Nutrition5k records exceed these limits; ridge values here therefore differ from unclipped ridge fits.
+The \emph{macro-preserving} null shuffles scores only within strata of ingredients. Strata are either (a) $k$-means clusters of standardised Nutrition5k per-gram energy, fat and protein (12, 24, 48 and 96 requested clusters; 11, 20, 26 and 38 strata after merging those with fewer than three ingredients) or (b) the 12 FNDDS food groups. The decision statistic is $R^2_{\text{Combined}}-R^2_{\text{Macros}}$, with one-sided empirical $p=(1+\#\{\text{null}\ge\text{real}\})/(B+1)$ and $B=200$. Ridge is run on all strata. XGBoost is run on one stratification, the energy/fat/protein setting whose ridge null best retained Macros $R^2$ (96 requested clusters); this choice was made from Macros $R^2$ retention, not from the gain's $p$-value. For XGBoost, \texttt{max\_depth} is tuned once on the real target and then held fixed for the real and permuted targets. All nulls use three repeats of plate-grouped 5-fold CV. In the ridge nulls, macronutrient inputs are clipped using the thresholds and the physically-impossible-value rationale described in Section~\ref{sec:cohort}.
 
 \paragraph{Sensitivity.} Agreement, known groups, cross-validation and the global ridge diagnostic are repeated on the fixed 2,477-dish cohort. A second sensitivity run excludes the 223 cohort dishes containing the generic ingredient \texttt{fish}, whose Nutrition5k record is physically impossible (Section~\ref{sec:audit}), and repeats the analyses including the macro-preserving null; ridge nulls are also run after excluding all 405 seafood-containing dishes. Because per-dish AMDR does not depend on any mapping, any change in AMDR summaries between the two samples can only arise from sample composition; this is reported as a mean/SD/median contrast.
 
@@ -317,7 +318,7 @@ Sample & Feature set (\#features) & AMDR & Food Compass & Nutri-Score & NRF9.3\\
 \label{fig:r2}
 \end{figure*}
 
-Table~\ref{tab:h1} gives the pre-specified H1 tests. Combined features significantly reduce MSE relative to Macros for Food Compass, Nutri-Score and NRF9.3 in all three samples (relative reductions 53--69\%, Holm-adjusted $p<0.01$). For AMDR the difference is in the \emph{opposite} direction (Combined worse by 41--49\%), so H1 is not supported for this target. Across all four targets Macros beat Presence and Combined beat Presence (Holm $p<0.01$ in all three samples). These tests use $K=15$ folds. They show a predictive gain, not that the gain reflects information in ingredient identity; that question is addressed by the permutation nulls.
+Table~\ref{tab:h1} gives the pre-specified H1 tests. Combined features significantly reduce MSE relative to Macros for Food Compass, Nutri-Score and NRF9.3 in all three samples (relative reductions 53--69\%, Holm-adjusted $p<0.01$). For AMDR the difference is in the \emph{opposite} direction (Combined worse by 41--49\%), so H1 is not supported for this target. Across all four targets Macros beat Presence and Combined beat Presence (Holm $p<0.01$ in all three samples). These tests use $K=15$ folds. They show a predictive gain, not that the gain reflects information in ingredient identity; that question is addressed by the macro-preserving permutation null, which in this paper was evaluated for Food Compass only.
 
 % H1 table changed to table* to avoid overlap with the neighbouring column.
 \begin{table*}[t]
@@ -352,9 +353,13 @@ Sample & Target & $\Delta$MSE & Rel.\ red. & 95\% boot CI & $p_{\text{Holm}}$\\
 
 \subsection{Permutation tests}
 
-\paragraph{Global shuffle.} In the earlier run (one repeat, 50 permutations; Table~\ref{tab:perm}, Fig.~\ref{fig:perm}), Presence predicted the shuffled Food Compass target as well as the real one ($R^2=0.652$ vs.\ $0.638$). Combined $R^2$ was 0.81 with the real mapping and 0.63 with shuffled mappings, and the Combined$-$Presence gain fell from 0.17 to about 0 ($-0.02$), each with $p=0.02$. Macros $R^2$ collapsed from 0.58 to $-0.03$, so the Combined$-$Macros gain rose (0.23 real vs.\ 0.66 shuffled). At the final settings (200 permutations, three repeats, clipped inputs) the pattern is the same in direction: Presence 0.640 real vs.\ 0.649 shuffled; Combined 0.748 vs.\ 0.662; Combined$-$Presence 0.107 vs.\ 0.013; Macros 0.476 vs.\ 0.044; Combined$-$Macros 0.272 vs.\ 0.618.
+All permutation results below concern the Food Compass target only; the macro-preserving test was not performed for Nutri-Score or NRF9.3.
 
-\paragraph{Macro-preserving shuffle.} Table~\ref{tab:null} and Fig.~\ref{fig:null} give the deciding test. \textbf{The real Combined$-$Macros gain does not exceed the null in any stratification.} For ridge, $p\ge0.99$ for all five stratifications; for XGBoost the real gain is 0.083 against a null mean of 0.122 ($p=0.995$). In both cases the real gain lies below the null mean. Excluding fish dishes gives the same result (ridge $p\ge0.97$; XGBoost 0.085 vs.\ 0.122, $p=0.980$), as do the ridge nulls without any seafood ($p\ge0.84$).
+\paragraph{Global shuffle (secondary diagnostic).}
+The final global-shuffle run used 200 permutations and three CV repeats. Presence predicted the shuffled Food Compass target about as well as the real target ($R^2=0.649$ vs.\ $0.640$). Combined $R^2$ was 0.748 with the real mapping and 0.662 with shuffled mappings; Combined$-$Presence was 0.107 and 0.013, respectively. However, Macros $R^2$ fell from 0.476 to 0.044 under global shuffling, so the Combined$-$Macros gain rose from 0.272 to 0.618. The global null therefore breaks the macronutrient--target relationship and cannot establish whether ingredient identity adds information beyond macronutrients. For this reason, the earlier one-repeat, 50-permutation global-null table and figure are not retained as inferential evidence.
+
+\paragraph{Macro-preserving shuffle (primary permutation test).}
+Table~\ref{tab:null} and Fig.~\ref{fig:null} give the deciding test. \textbf{The real Combined$-$Macros gain does not exceed the null in any stratification.} For ridge, the real gain is 0.272 for all five stratifications, while the null means range from 0.383 to 0.447; the one-sided empirical $p$-values are at least 0.990. In the selected 96-cluster energy/fat/protein stratification (38 final strata), the ridge null mean is 0.408 (95\% range 0.312--0.532; $p=0.990$). For XGBoost, the real gain is 0.083 against a null mean of 0.122 (95\% range 0.089--0.157; $p=0.995$). In both cases the real gain lies below the null mean. Excluding fish dishes gives the same result (ridge $p\ge0.97$; XGBoost 0.085 vs.\ 0.122, $p=0.980$), as do the ridge nulls without any seafood ($p\ge0.84$).
 
 The strata preserve macronutrient information only partly: Macros $R^2$ under the null is lower than its real value (Table~\ref{tab:null}), which tends to enlarge the null gain. As a secondary check, we divided the gain by the variance Macros leave unexplained, $(R^2_C-R^2_M)/(1-R^2_M)$. The real value still does not exceed the null (XGBoost 0.680 vs.\ 0.686, $p=0.55$; ridge $p\ge0.89$ in the full and fish-excluded samples). Absolute XGBoost Combined $R^2$ is higher for the real mapping than for the permuted ones (0.961 vs.\ 0.945, $p=0.01$), but so is Macros $R^2$.
 
@@ -382,7 +387,6 @@ Ridge, no fish & Energy/fat/protein, 11 & 0.475/0.258 & 0.289 & 0.442 [0.332, 0.
  & Energy/fat/protein, 26 & 0.475/0.306 & 0.289 & 0.420 [0.317, 0.523] & 0.990\\
  & Energy/fat/protein, 38 & 0.475/0.344 & 0.289 & 0.390 [0.298, 0.508] & 0.975\\
  & Food group, 12 & 0.475/0.351 & 0.289 & 0.397 [0.303, 0.495] & 0.990\\
-\midrule
 XGBoost, no fish & Energy/fat/protein, 38 & 0.877/0.824 & 0.085 & 0.122 [0.087, 0.159] & 0.980\\
 \bottomrule
 \end{tabular}
@@ -394,40 +398,6 @@ XGBoost, no fish & Energy/fat/protein, 38 & 0.877/0.824 & 0.085 & 0.122 [0.087, 
 \includegraphics[width=0.9\textwidth]{fig_null_macro.png}
 \caption{Null distributions of the Combined$-$Macros gain under within-stratum shuffling (38 energy/fat/protein strata) with the real gain (vertical line), full sample.}
 \label{fig:null}
-\end{figure*}
-
-\begin{table}[t]
-\centering
-\caption{Earlier global permutation (ridge, one repeat of plate-grouped 5-fold CV, unclipped inputs). Shuffled values are means over 50 permutations with 2.5--97.5 percentile range.}
-\label{tab:perm}
-\scriptsize
-\setlength{\tabcolsep}{2pt}
-\fitcol{
-\begin{tabular}{llcc}
-\toprule
-Sample & Quantity & Real & Shuffled\\
-\midrule
-\multirow{5}{*}{Full} & $R^2$ Presence & 0.638 & 0.652 [0.625, 0.677]\\
- & $R^2$ Macros & 0.579 & $-0.028$ [$-0.224$, 0.075]\\
- & $R^2$ Combined & 0.807 & 0.630 [0.492, 0.681]\\
- & Comb.$-$Macros & 0.228 & 0.657 [0.507, 0.808]\\
- & Comb.$-$Presence & 0.168 & $-0.022$ [$-0.152$, 0.017]\\
-\midrule
-\multirow{5}{*}{No-SUB} & $R^2$ Presence & 0.689 & 0.710 [0.662, 0.745]\\
- & $R^2$ Macros & 0.711 & 0.048 [0.003, 0.227]\\
- & $R^2$ Combined & 0.880 & 0.714 [0.661, 0.771]\\
- & Comb.$-$Macros & 0.170 & 0.666 [0.525, 0.736]\\
- & Comb.$-$Presence & 0.191 & 0.004 [$-0.037$, 0.062]\\
-\bottomrule
-\end{tabular}
-}
-\end{table}
-
-\begin{figure*}[t]
-\centering
-\includegraphics[width=0.85\textwidth]{fig_perm.png}
-\caption{Earlier global permutation, Food Compass: ridge out-of-fold $R^2$ with the real ingredient mapping (solid) and with shuffled mappings (hatched, mean and 95\% range over 50 permutations).}
-\label{fig:perm}
 \end{figure*}
 
 \subsection{Mapping audit}
@@ -464,7 +434,7 @@ celery root & celery $\to$ celeriac & identity correction\\
 
 \subsection{Substitute sensitivity}
 
-The no-SUBSTITUTE cohort retains 2,477 of 4,643 dishes (53.3\%). Mean AMDR is 76.19 (SD 14.09, median 75.38) in the full sample and 72.55 (SD 13.89, median 71.14) in the cohort: a contrast of $-3.64$ in the mean, $-0.20$ in SD and $-4.24$ in the median (Fig.~\ref{fig:dist}). Because per-dish AMDR is computed from Nutrition5k macronutrients and is identical in both analyses, this contrast is entirely a \emph{sample-composition} effect and cannot be attributed to the substitute mappings. The cross-validation ordering, H1 outcomes and the earlier global-permutation pattern are the same in the cohort (Tables~\ref{tab:cv}, \ref{tab:h1}, \ref{tab:perm}); the macro-preserving null was not run on this cohort. Meanwhile, agreement of AMDR with the other scores and the known-groups AUC are higher (Tables~\ref{tab:agree}, \ref{tab:known}).
+The no-SUBSTITUTE cohort retains 2,477 of 4,643 dishes (53.3\%). Mean AMDR is 76.19 (SD 14.09, median 75.38) in the full sample and 72.55 (SD 13.89, median 71.14) in the cohort: a contrast of $-3.64$ in the mean, $-0.20$ in SD and $-4.24$ in the median (Fig.~\ref{fig:dist}). Because per-dish AMDR is computed from Nutrition5k macronutrients and is identical in both analyses, this contrast is entirely a \emph{sample-composition} effect and cannot be attributed to the substitute mappings. The cross-validation ordering and H1 outcomes are the same in the cohort (Tables~\ref{tab:cv} and \ref{tab:h1}); the macro-preserving null was not run on this cohort. Meanwhile, agreement of AMDR with the other scores and the known-groups AUC are higher (Tables~\ref{tab:agree} and \ref{tab:known}).
 
 \begin{figure}[t]
 \centering
@@ -476,23 +446,40 @@ The no-SUBSTITUTE cohort retains 2,477 of 4,643 dishes (53.3\%). Mean AMDR is 76
 % ============================================================
 \section{Discussion}
 
-\paragraph{What the ingredient advantage means.} Under plate-grouped validation, ingredient information still helps XGBoost predict Food Compass, Nutri-Score and NRF9.3 on top of macronutrients, and H1 holds for these three targets. But the mapping-permutation null shows that this advantage is not evidence that ingredient identity carries health-relevant information. Each of these scores is a (mass-weighted) function of per-ingredient values, so presence indicators can reconstruct them whether the per-ingredient values are real or randomly reassigned: Presence achieves $R^2=0.65$ on the shuffled target versus $0.64$ on the real one, and the Combined$-$Macros gain increases rather than decreases under shuffling. By the criterion set out in advance, the claim that ingredient identity adds information beyond macronutrients is therefore not supported. The residual signal is small: Combined $R^2$ is about 0.17--0.18 higher with the real than with the shuffled mapping, and the Combined$-$Presence gain disappears when the mapping is shuffled, which indicates that macronutrients add information about the real mapping that identity alone does not provide. This is the expected direction (real scores correlate with nutrient content) rather than a new finding about ingredients.
+\paragraph{What the ingredient advantage means.}
+Under plate-grouped validation, ingredient information helps XGBoost predict Food Compass, Nutri-Score and NRF9.3 on top of macronutrients, and the pre-specified H1 comparisons show lower held-out error for the Combined feature set. However, these predictive gains do not demonstrate that ingredient identity contributes information beyond macronutrients. The appropriate test is the macro-preserving permutation null, not the global shuffle, and in this paper that test was run for Food Compass only. In the selected ridge energy/fat/protein stratification, the real Combined$-$Macros gain is 0.272, below the null mean of 0.408 ($p=0.990$). For XGBoost, the real gain is 0.083, below the null mean of 0.122 ($p=0.995$). The real gain also fails to exceed the null in the other ridge stratifications. Thus, under the tested macro-preserving nulls, we find no evidence that ingredient identity adds predictive information beyond macronutrients for the mapping-derived Food Compass target; whether the same holds for Nutri-Score or NRF9.3 is untested and should not be assumed from this result.
 
-\paragraph{AMDR as a target.} Because AMDR depends only on food-level macronutrients, it is predicted almost perfectly from them ($R^2=0.990$); extra ingredient features only add variance, which explains why Combined is slightly worse than Macros. Presence alone explains 59\% of AMDR variance, so ingredient identity does correlate with macronutrient balance, but that is a statement about which foods are fatty or starchy, not about healthiness. AMDR is also nearly uncorrelated with Food Compass ($\rho=-0.02$) and ranks processed dishes marginally above plant-forward ones (AUC 0.43), confirming that macronutrient balance and nutrient-profile healthiness are different constructs.
+The global shuffle gives a different-looking result because it disrupts the relationship between macronutrients and the target. In the final global run, Macros $R^2$ falls from 0.476 to 0.044, while the Combined$-$Macros gain rises from 0.272 to 0.618. This is not evidence of an ingredient-specific contribution: once the macronutrient--target relationship is broken, the comparison no longer isolates the incremental contribution of ingredient identity. The global result is therefore reported only as a diagnostic of target construction and not as the basis for the paper's conclusion.
 
-\paragraph{Why the AMDR relationship changes in the sensitivity sample.} Per-dish AMDR is identical in both analyses, so changes in summaries and associations arise from \emph{which dishes} are kept. Dropping substitute-containing dishes removes nearly half of the processed/energy-dense group (447 to 235 dishes), lowers mean AMDR by 3.6 points, and flips the AMDR known-groups AUC from 0.43 to 0.67. Substitute-containing dishes are not a random subset, so results on the restricted sample cannot be interpreted as the effect of substitute mappings. We recommend reporting both samples.
+The macro-preserving null also requires careful interpretation. The strata preserve macronutrient information only partly: Macros $R^2$ is lower under the null than under the real mapping. This can enlarge the null Combined$-$Macros gain. As a secondary check, we divided the gain by the variance Macros leave unexplained, $(R^2_C-R^2_M)/(1-R^2_M)$. The real value still does not exceed the null (XGBoost 0.680 vs.\ 0.686, $p=0.55$; ridge $p\ge0.89$ in the full and fish-excluded samples). These results support a cautious conclusion: the experiments do not establish an incremental ingredient-identity signal beyond macronutrients.
 
-\paragraph{Effect of validation.} 94.9\% of scans share an inferred plate group with another scan, so ordinary k-fold validation would have placed near-duplicates in different folds. The preliminary random-split results (Appendix, Table~\ref{tab:prelim}) and the grouped results are not directly comparable (different cohort, features and learner settings), so we do not claim a measured leakage magnitude. A like-for-like comparison of dish-identifier folds against plate-group folds is left for future work.
+\paragraph{AMDR as a target.}
+Because AMDR depends only on food-level macronutrients, it is predicted almost perfectly from them ($R^2=0.990$); extra ingredient features only add variance, which explains why Combined is slightly worse than Macros. Presence alone explains 59\% of AMDR variance, so ingredient identity does correlate with macronutrient balance, but that is a statement about which foods are fatty or starchy, not about healthiness. AMDR is also nearly uncorrelated with Food Compass ($\rho=-0.02$) and ranks processed dishes marginally above plant-forward ones (AUC 0.43), confirming that macronutrient balance and nutrient-profile healthiness are different constructs.
+
+\paragraph{Why the AMDR relationship changes in the sensitivity sample.}
+Per-dish AMDR is identical in both analyses, so changes in summaries and associations arise from \emph{which dishes} are kept. Dropping substitute-containing dishes removes nearly half of the processed/energy-dense group (447 to 235 dishes), lowers mean AMDR by 3.6 points, and flips the AMDR known-groups AUC from 0.43 to 0.67. Substitute-containing dishes are not a random subset, so results on the restricted sample cannot be interpreted as the effect of substitute mappings. We recommend reporting both samples.
+
+\paragraph{Effect of validation.}
+94.9\% of scans share an inferred plate group with another scan, so ordinary k-fold validation would have placed near-duplicates in different folds. The preliminary random-split results (Appendix, Table~\ref{tab:prelim}) and the grouped results are not directly comparable (different cohort, features and learner settings), so we do not claim a measured leakage magnitude.
+
+\paragraph{Limitations.}
+Several limitations qualify the interpretation of these results. First, plate groups are inferred heuristically from scan timestamps and nested ingredient sets rather than supplied as ground-truth plate identifiers; grouping errors may therefore remain. Second, the dish-level Food Compass value is a mass-weighted average of ingredient scores, although Food Compass is defined for individual foods and is not an additive score for mixtures. Third, the Nutri-Score calculation uses a simplified implementation of the 2017 general-food algorithm and omits several special-case rules; the 2023 revision is not used. Similarly, SR28 does not provide added-sugar values, so total sugars is used in the NRF9.3 calculation instead of added sugars. Fourth, ingredient-to-database mappings necessarily use proxies for some foods, and approximately 22\% of ingredient mass remains flagged by the mapping audit. Fifth, Nutrition5k represents a single US cafeteria setting, which limits generalisation to other populations, cuisines, preparation methods and food environments. Sixth, the macro-preserving permutation null was evaluated only for the Food Compass target; it was not run for Nutri-Score or NRF9.3, so the finding that ingredient identity does not exceed the null applies specifically to Food Compass and should not be generalised to the other two scores without further testing. Finally, the targets are constructed nutrient-profile scores rather than independently observed health outcomes; no clinical or other health-outcome validation is performed. The macro-preserving strata also retain macronutrient information only partly, as shown by the lower Macros $R^2$ under the null. Consequently, the permutation results should be interpreted as evidence under the tested null constructions rather than as proof that ingredient identity can never provide additional information.
 
 % ============================================================
 \section{Conclusion}
 
-Using plate-grouped validation, we find that combining ingredient presence with macronutrients lowers prediction error for Food Compass, Nutri-Score and NRF9.3 but not for the AMDR balance score. A mapping-permutation test, however, shows that ingredient presence predicts a shuffled Food Compass target as well as the real one, and that the Combined-over-Macros gain does not attenuate; hence the improvement mainly reflects how the targets are built from ingredient-level values. Restricting to dishes without substitute mappings changes AMDR summaries purely through sample composition. Future work should repeat the analysis with more CV repeats and permutations, run the null with XGBoost, quantify the effect of the grouping window and compare against dish-identifier folds, and evaluate against independently validated outcomes rather than mapping-derived scores.
+Using plate-grouped validation, we find that combining ingredient presence with macronutrients lowers prediction error for Food Compass, Nutri-Score and NRF9.3 but not for the AMDR balance score. These predictive improvements alone do not establish that ingredient identity contributes information beyond macronutrients. The macro-preserving permutation test provides the relevant comparison: for the Food Compass target, the real Combined-minus-Macros gain is below the null mean for both ridge regression and XGBoost, and it does not exceed the null in any tested stratification; the analogous test was not run for Nutri-Score or NRF9.3. The global permutation is not suitable for this conclusion because it destroys the macronutrient--target relationship and mechanically changes the Combined-minus-Macros comparison. We therefore find no evidence, under the macro-preserving nulls tested here, that ingredient identity adds predictive information beyond macronutrients for the mapping-derived Food Compass target. Restricting to dishes without substitute mappings changes AMDR summaries through sample composition rather than changes in the per-dish AMDR calculation. These findings should be interpreted in light of the inferred plate groups, approximate dish-level nutrient scores, mapping uncertainty, the limited scope of the macro-preserving null, and the absence of independent health-outcome validation.
 
 % ============================================================
-\section*{Reproducibility}
+\section*{Reproducibility and Code Availability}
 
-The analysis is a single Python notebook (pandas, scikit-learn \cite{pedregosa2011}, XGBoost) that takes six input files and writes all tables reported here; random seeds are fixed (42). Plate-group assignments and diagnostics are exported as CSV files for inspection.
+The analysis is implemented in a Python notebook using pandas, scikit-learn \cite{pedregosa2011} and XGBoost. Random seeds are fixed (42). Plate-group assignments and diagnostics are exported as CSV files for inspection. The code, analysis outputs and documentation are available at:
+
+\begin{center}
+\url{https://github.com/Abhik004/nutrition5k-ingredient-analysis/tree/main}
+\end{center}
+
+The repository includes the analysis notebook, source code, mapping and nutrient-override tables, final analysis outputs, figures, package requirements and instructions for reproducing the results.
 
 % ============================================================
 \appendices
@@ -537,7 +524,7 @@ W.~Min, S.~Jiang, L.~Liu, Y.~Rui, and R.~Jain, ``A survey on food computing,'' \
 A.~Meyers \emph{et al.}, ``Im2Calories: Towards an automated mobile vision food diary,'' in \emph{Proc. IEEE Int. Conf. Computer Vision (ICCV)}, 2015, pp.~1233--1241.
 
 \bibitem{bossard2014food101}
-L.~Bossard, L.~Guillaumin, and V.~Van~Gool, ``Food-101 -- mining discriminative components with random forests,'' in \emph{Proc. European Conf. Computer Vision (ECCV)}, 2014, pp.~446--461.
+L.~Bossard, M.~Guillaumin, and L.~Van~Gool, ``Food-101 -- mining discriminative components with random forests,'' in \emph{Proc. European Conf. Computer Vision (ECCV)}, 2014, pp.~446--461.
 
 \bibitem{salvador2017recipe1m}
 A.~Salvador \emph{et al.}, ``Learning cross-modal embeddings for cooking recipes and food images,'' in \emph{Proc. IEEE Conf. Computer Vision and Pattern Recognition (CVPR)}, 2017, pp.~3068--3076.
@@ -608,4 +595,3 @@ F.~Pedregosa \emph{et al.}, ``Scikit-learn: Machine learning in Python,'' \emph{
 \end{thebibliography}
 
 \end{document}
-
