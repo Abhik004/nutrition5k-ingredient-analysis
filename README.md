@@ -23,3 +23,26 @@ This repository contains the analysis notebook, its six input CSV files, exporte
 
 Install the packages listed in `requirements.txt`. Google Colab-specific upload/download helpers are provided by Colab itself.
 
+## Data Sources and Licensing
+
+This repository contains **analysis code only**. It does not redistribute
+the underlying datasets. To reproduce the analysis you must separately
+obtain:
+
+- **Nutrition5k** (Thames et al., CVPR 2021), Google Research —
+  dish and ingredient metadata, released under **CC BY 4.0**.
+  https://github.com/google-research-datasets/Nutrition5k
+  Please cite the original paper when using this data.
+
+- **Food Compass** ingredient-score mapping (Mozaffarian et al.,
+  *Nature Food*, 2021) — supplementary data used for ingredient-level
+  Food Compass scores. See the paper's Supplementary Information for
+  the applicable reuse terms before redistributing any derived values.
+
+- **USDA FoodData Central / SR28 / FNDDS** — U.S. government work,
+  in the public domain in the United States.
+  https://fdc.nal.usda.gov/
+
+This code is released under the MIT License (see `LICENSE`). The license
+covers only the code in this repository; it does not grant any rights to
+the above third-party datasets, which remain governed by their own terms.
